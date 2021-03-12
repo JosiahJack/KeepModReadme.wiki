@@ -8,6 +8,7 @@ What started as an effort to add a few items from both mission packs into one si
 * Kinn (Marcher, etc.)
 * Custents
 * extras_r5
+* Other various community contributions
 
 Arcane Dimensions serves as the primary base for all added content due to its excellent formatting, enhanced enemy infighting code, and excellent structure.
 
