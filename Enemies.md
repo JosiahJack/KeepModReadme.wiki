@@ -62,4 +62,10 @@ All enemies have certain attributes in common.  All enemies start with `monster_
 * **If Set:** Monster will only appear if the player has the upgraded weapon. upgrade_axe is the Shadow Axe that can gib fallen zombies, upgrade_ssg is the Widowmaker (triple shotgun), upgrade_lg is the AD plasmagun.
 * **If Left Blank:** The monster will appear normally.
 
+
+#### `nomonstercount`
+* **Type:** boolean (0 or 1)
+* **If Set:** Enemy won't count towards the total until it is killed.  Useful for monsters in secret areas or in super secrets.
+* **If Left Blank:** Enemy counts as 1 towards the count.  If this is a denizen, will count towards the total number of denizens instead.
+
 # Example Monster
