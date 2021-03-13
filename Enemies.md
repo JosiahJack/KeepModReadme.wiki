@@ -98,3 +98,30 @@ All integer and boolean types below are actually handled as floating point numbe
 |-----------|-----------|-----------|-------------|-----------|----------------|
 |Projectile Attacks|Example Shot|Hit(Splash)|10(40)|Min-Max|||
 
+
+<table>
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Description</th>
+            <th>Picture</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td rowspan=4>monster_example</td>
+            <td rowspan=2>Test A</td>
+            <td>L3 Name A</td>
+        </tr>
+        <tr>
+            <td>L3 Name B</td>
+        </tr>
+        <tr>
+            <td rowspan=2>L2 Name B</td>
+            <td>L3 Name C</td>
+        </tr>
+        <tr>
+            <td>L3 Name D</td>
+        </tr>
+    </tbody>
+</table>
