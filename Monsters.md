@@ -1,1 +1,0 @@
-The enemies of Quake, commonly referred to as monsters, are many and varied.  Keep contains support for over 130 different enemies.  Many have alternate skins or upgraded versions such as the ogre family, death knight brigade, grunts, and enforcers.
