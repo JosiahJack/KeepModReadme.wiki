@@ -87,6 +87,55 @@ All integer and boolean types below are actually handled as floating point numbe
 * **If Set:** When monster infights with another monster, it's damage will be multiplied by this `infightextra` value.  Can be less than 1 if you want infighting to take longer.  Cannot be less than or equal to 0 or it will be treated as if it were left blank...
 * **If Left Blank:** Will default to 1.  Normal damage will be dealt against other monsters.
 
+#### `pain_ignore`
+* **Type:** boolean (0 or 1)
+* **If Set:** Monster will never go into pain animation.
+* **If Left Blank:** Monster will react to pain normally, if they have a pain animation.
+
+#### `noinfighting`
+* **Type:** boolean (0 or 1)
+* **If Set:** Monster will not react to damage from monsters, unless they are psychotic.  Will still change enemy to another player if damaged by a player.
+* **If Left Blank:** Monster will react and infight normally with other monsters, so long as they have opposing alignment, differing classgroups, differing classnames.
+
+#### `no_liquiddmg`
+* **Type:** boolean (0 or 1)
+* **If Set:** Monster will not get hurt by lava or slime.
+* **If Left Blank:** If monster is normally damaged by a particular liquid, they will be damaged.  E.g. zombies are usually damaged by most things.
+
+#### `no_zaware`
+* **Type:** boolean (0 or 1)
+* **If Set:** Monster will not adjust lobbing aim for difference in height.  Usually only useful for ogres.  This is default ID1 behavior for normal ogres and has no affect on standard monster_ogre's.  This flag is really only useful for Hunter Ogres (monster_hogre, monster_hogremac, monster_hogreham).
+* **If Left Blank:** If monster has z-aware capability, it will adjust its aim to help it hit players better...somewhat uncannily accurately too.  Only Hunter Ogres have this ability (monster_hogre, monster_hogremac, monster_hogreham)
+
+#### `bboxtype`
+float BBOX_TINY = 1;		// -16 -16 -24, 16 16 16
+float BBOX_SQUARE = 2;		// -20 -20 -20, 20 20 20
+float BBOX_FLAT = 3;		// -24 -24 -24, 24 24 22
+float BBOX_SHORT = 4;		// -16 -16 -24, 16 16 32
+float BBOX_TALL = 5;		// -16 -16 -24, 16 16 40
+float BBOX_XTALL = 6;		// -16 -16 -24, 16 16 64
+float BBOX_WIDE = 7;		// -24 -24 -24, 24 24 40
+float BBOX_GIANT = 8;		// -24 -24 -24, 24 24 64
+float BBOX_WIDEFLAT = 9;	// -32 -32 -24, 32 32 24
+float BBOX_MASSIVE = 10;	// -32 -32 -24, 32 32 64
+float BBOX_GOLEM = 11;		// -24 -24 -24, 24 24 72
+float BBOX_DOG = 12;		// -20 -20 -24, 20 20 16
+float BBOX_SHADE = 13;		// -64 -64 -24, 64 64 64
+float BBOX_FISH = 14;		// -16 -16 -24, 16 16 24
+float BBOX_FISHS = 15;		// -12 -12 -16, 12 12 16
+float BBOX_EEL = 16;		// -16 -16 -16, 16 16 16
+float BBOX_WYRM = 17;		// -112 -112 -24, 112 112 112
+float BBOX_RYU = 18;		// -56 -56 -24, 56 56 56
+float BBOX_HYDRA = 19;		// -20 -20 -16, 20 20 16
+float BBOX_WILLY = 20;		// -32 -32 -24, 32 32 5
+float BBOX_CYBER = 21;		// -20 -20 -36, 20 20 74
+float BBOX_ANACONDA = 22;	// -32 -32 -16, 32 32 174
+float BBOX_JUSTICE = 23;	// -16 -16 -24, 16 16 56	Vol 32 x 32 x 80
+float BBOX_PSYDER = 24;		// -32 -32 -24, 32 32 160	Vol 64 x 64 x 184
+float BBOX_XMASSIVE = 25;	// -32 -32 -24, 32 32 80	Vol 64 x 64 x 104
+float BBOX_BRKTINY = 26;	// -12 -12 -24, 12 12 16	Vol 24 x 24 x 40
+float BBOX_SHALBOSS = 27;	// -46 -40 -24, 46 40 100   Vol 92 x 80 x 124
+
 ***
 
 # Example Monster
