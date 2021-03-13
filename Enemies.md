@@ -4,9 +4,13 @@ The enemies of Quake, commonly referred to as monsters, are many and varied.  Ke
 All enemies have certain attributes in common.  All enemies start with `monster_` in their entity's classname.
 
 #### `spawnflags`
-This value is a decimal value used as on/off bits.  Each bit indicates whether to use or don't use a certain option.  The sum of the decimal values is the resultant `value` of the `key` called `spawnflags` (Recall that Quake uses `key|value` pairs on all entities (what Quake calls an object) to specify data about that entity, for instance `targetname|hello` gives that entity the name of "hello"). 
-* 1 : Ambush
-* 2 (Special option, see specific enemy's use)
-* 4
+This value is a decimal value used as on/off bits.  Each bit indicates whether to use or don't use a certain option.  The sum of the decimal values is the resultant `value` of the `key` called `spawnflags` (Recall that Quake uses `key|value` pairs on all entities to specify data about that entity, for instance `targetname|hello` gives that entity the name of "hello").  For spawnflags, level editors let you check off checkboxes to select certain options.  The values are summed together to give the `value` to `spawnflags`; for instance checking 2, 4, and 8 gives a summed `value` of `14`.  Since each value is equal to the binary equivalent of 1, 10, 100, 1000, etc. each sum is inherently unique and guarantees that only certain digit places are changed from 0 to 1.  The maximum number of bits available is 24. `Technical Note: since Quake uses 32 bit floats, you might wonder why we can't use all 32.  The remaining bits would be used to indicate positive/negative and to specify power to raise to such as 2 for squared, but Quake's parser doesn't look at these for spawnflags.`
+* 1  : Ambush - This makes enemies not react to nearby angry monsters or noises of the player.  They will lurk until targeted or until they see the player.
+* 2  : (Special option, see specific enemy's use)
+* 4  : (Special option, see specific enemy's use)
+* 8  : No Sightsound - This prevents enemies from making their usual alert noise when they are targeted or see the player.
+* 16 : NoIdle - This prevents enemies from making their usual idle noises while standing or walking, useful for lurking monsters who are hiding in closets or around corners.
+* 32 : NoGFX - Only useful if 64 Delay Spawn is also set.  This prevents them from making the usual teleport sound or teleglitter effects when they spawn in.
+* 64 : Delay Spawn - Super useful. Makes it such that monster will only spawn in when targeted.  Monster will spawn right where placed, if there's room.  Only spawns once. In standard Quake (also lovingly referred to as "vanilla"), it was necessary to have the monster standing in a place such as a separate box off to the side of the map with a `trigger_teleport` on top of them that would be `target`ed to have them teleport in to an `info_teleport_destination`.  This is no longer necessary and reduces the complexity for teleporting in monsters.
 
 # Example Monster
