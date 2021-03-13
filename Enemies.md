@@ -28,11 +28,11 @@ All integer and boolean types below are actually handled as floating point numbe
 |2048 | Not in Deathmatch |This monster will be completely removed for specialty Deathmatch modes.  NOTE: All monsters are usually removed for normal Deathmatch.|
 |4096 | | (Special option, if used, see specific enemy's use)|
 | 8192 | | (Special option, if used, see specific enemy's use)|
-| 16384 |(Special option, if used, see specific enemy's use)|
+|16384 | |(Special option, if used, see specific enemy's use)|
 |32768 | Can Drown | This monster will drown when in a liquid (water, slime, lava).|
 |65536 | | (Special option, if used, see specific enemy's use)|
 |131072 | | (Special option, if used, see specific enemy's use)|
-| 262144 | | (Special option, if used, see specific enemy's use)|
+|262144 | | (Special option, if used, see specific enemy's use)|
 |524288 | | (Special option, if used, see specific enemy's use)|
 |1048576 | | (Special option, if used, see specific enemy's use)|
 |2097152 | | (Special option, if used, see specific enemy's use)|
@@ -90,3 +90,6 @@ All integer and boolean types below are actually handled as floating point numbe
 ***
 
 # Example Monster
+|Name  |Key |Desription|Picture|
+|------|----|----------|-------|
+|Entity|<entity_name>|||
