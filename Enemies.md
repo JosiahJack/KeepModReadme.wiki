@@ -11,6 +11,11 @@ All integer and boolean types below are actually handled as floating point numbe
 #### `spawnflags`
 * **Type:** integer
 * **If Set:** This value is a decimal value used as on/off bits.  Each bit indicates whether to use or don't use a certain option.  The sum of the decimal values is the resultant `value` of the `key` called `spawnflags` (Recall that Quake uses `key|value` pairs on all entities to specify data about that entity, for instance `targetname|hello` gives that entity the name of "hello").  For spawnflags, level editors let you check off check boxes to select certain options.  The values are summed together to give the `value` to `spawnflags`; for instance checking 2, 4, and 8 gives a summed `value` of `14`.  Since each value is equal to the binary equivalent of 1, 10, 100, 1000, etc. each sum is inherently unique and guarantees that only certain digit places are changed from 0 to 1.  The maximum number of bits available is 24. `Technical Note: since Quake uses 32 bit floats, you might wonder why we can't use all 32.  The remaining bits would be used to indicate positive/negative and to specify power to raise to such as 2 for squared, but Quake's parser doesn't look at these for spawnflags.`
+
+|Number|Name|Desription|
+|------|----|----------|
+|1|Ambush|This makes enemies not react to nearby angry monsters or noises of the player.  They will lurk until targeted or until they see the player.|
+
 > * 1  : Ambush - This makes enemies not react to nearby angry monsters or noises of the player.  They will lurk until targeted or until they see the player.
 > * 2  : (Special option, if used, see specific enemy's use)
 > * 4  : (Special option, if used, see specific enemy's use)
