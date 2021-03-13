@@ -4,14 +4,44 @@ The enemies of Quake, commonly referred to as monsters, are many and varied.  Ke
 All enemies have certain attributes in common.  All enemies start with `monster_` in their entity's classname.
 
 #### `spawnflags`
-This value is a decimal value used as on/off bits.  Each bit indicates whether to use or don't use a certain option.  The sum of the decimal values is the resultant `value` of the `key` called `spawnflags` (Recall that Quake uses `key|value` pairs on all entities to specify data about that entity, for instance `targetname|hello` gives that entity the name of "hello").  For spawnflags, level editors let you check off checkboxes to select certain options.  The values are summed together to give the `value` to `spawnflags`; for instance checking 2, 4, and 8 gives a summed `value` of `14`.  Since each value is equal to the binary equivalent of 1, 10, 100, 1000, etc. each sum is inherently unique and guarantees that only certain digit places are changed from 0 to 1.  The maximum number of bits available is 24. `Technical Note: since Quake uses 32 bit floats, you might wonder why we can't use all 32.  The remaining bits would be used to indicate positive/negative and to specify power to raise to such as 2 for squared, but Quake's parser doesn't look at these for spawnflags.`
-* 1  : Ambush - This makes enemies not react to nearby angry monsters or noises of the player.  They will lurk until targeted or until they see the player.
-* 2  : (Special option, see specific enemy's use)
-* 4  : (Special option, see specific enemy's use)
-* 8  : No Sightsound - This prevents enemies from making their usual alert noise when they are targeted or see the player.
-* 16 : NoIdle - This prevents enemies from making their usual idle noises while standing or walking, useful for lurking monsters who are hiding in closets or around corners.
-* 32 : NoGFX - Only useful if 64 Delay Spawn is also set.  This prevents them from making the usual teleport sound or teleglitter effects when they spawn in.
-* 64 : Delay Spawn - Super useful. Makes it such that monster will only spawn in when targeted.  Monster will spawn right where placed, if there's room.  Only spawns once. In standard Quake (also lovingly referred to as "vanilla"), it was necessary to have the monster standing in a place such as a separate box off to the side of the map with a `trigger_teleport` on top of them that would be `target`ed to have them teleport in to an `info_teleport_destination`.  This is no longer necessary and reduces the complexity for teleporting in monsters.
-* 128 : Angry - This causes the monster to spawn angry at the player as if the monster had seen the player.  Usually used along with 64 Delay Spawn to have monsters teleport in angry, but also possible to have monster start angry at level start.  NOTE: This overrides the passive state of the monster and monster will always be upset at and attack the player.
+* **Type:** integer
+* **If Set:** This value is a decimal value used as on/off bits.  Each bit indicates whether to use or don't use a certain option.  The sum of the decimal values is the resultant `value` of the `key` called `spawnflags` (Recall that Quake uses `key|value` pairs on all entities to specify data about that entity, for instance `targetname|hello` gives that entity the name of "hello").  For spawnflags, level editors let you check off check boxes to select certain options.  The values are summed together to give the `value` to `spawnflags`; for instance checking 2, 4, and 8 gives a summed `value` of `14`.  Since each value is equal to the binary equivalent of 1, 10, 100, 1000, etc. each sum is inherently unique and guarantees that only certain digit places are changed from 0 to 1.  The maximum number of bits available is 24. `Technical Note: since Quake uses 32 bit floats, you might wonder why we can't use all 32.  The remaining bits would be used to indicate positive/negative and to specify power to raise to such as 2 for squared, but Quake's parser doesn't look at these for spawnflags.`
+> * 1  : Ambush - This makes enemies not react to nearby angry monsters or noises of the player.  They will lurk until targeted or until they see the player.
+> * 2  : (Special option, if used, see specific enemy's use)
+> * 4  : (Special option, if used, see specific enemy's use)
+> * 8  : No Sightsound - This prevents enemies from making their usual alert noise when they are targeted or see the player.
+> * 16 : NoIdle - This prevents enemies from making their usual idle noises while standing or walking, useful for lurking monsters who are hiding in closets or around corners.
+> * 32 : NoGFX - Only useful if 64 Delay Spawn is also set.  This prevents them from making the usual teleport sound or teleglitter effects when they spawn in.
+> * 64 : Delay Spawn - Super useful. Makes it such that monster will only spawn in when targeted.  Monster will spawn right where placed, if there's room.  Only spawns once. In standard Quake (also lovingly referred to as "vanilla"), it was necessary to have the monster standing in a place such as a separate box off to the side of the map with a `trigger_teleport` on top of them that would be `target`ed to have them teleport in to an `info_teleport_destination`.  This is no longer necessary by using this spawnflag and reduces the complexity for teleporting in monsters.
+> * 128 : Angry - This causes the monster to spawn angry at the player as if the monster had seen the player.  Usually used along with 64 Delay Spawn to have monsters teleport in angry, but also possible to have monster start angry at level start.  NOTE: This overrides the passive state of the monster and monster will always be upset at and attack the player.
+> * 256 : Not in Easy - This monster will be completely removed for Easy skill setting.
+> * 512 : Not in Normal - This monster will be completely removed for Normal skill setting.
+> * 1024 : Not in Hard - This monster will be completely removed for Hard and Nightmare skill setting.
+> * 2048 : Not in Deathmatch - This monster will be completely removed for specialty Deathmatch modes.  NOTE: All monsters are usually removed for normal Deathmatch.
+> * 4096 : (Special option, if used, see specific enemy's use)
+> * 8192 : (Special option, if used, see specific enemy's use)
+> * 16384 : (Special option, if used, see specific enemy's use)
+> * 32768 : Can Drown - This monster will drown when in a liquid (water, slime, lava).
+> * 65536 : (Special option, if used, see specific enemy's use)
+> * 131072 : (Special option, if used, see specific enemy's use)
+> * 262144 : (Special option, if used, see specific enemy's use)
+> * 524288 : (Special option, if used, see specific enemy's use)
+> * 1048576 : (Special option, if used, see specific enemy's use)
+> * 2097152 : (Special option, if used, see specific enemy's use)
+> * 4194304 : (Special option, if used, see specific enemy's use)
+> * 8388608 : (Special option, if used, see specific enemy's use)
+* **If Left Blank:** Monster will start and behave normally.
+
+
+#### `angrytarget`
+* **Type:** string
+* **If Set:** If monster starts angry (either spawnflag 128 or by being targeted), this specifies who to be angry at.  Monster will search for and find first entity with matching `targetname` in the edict list and set that entity to the monster's `enemy`, but only if the target is a monster.
+* **If Left Blank:** A player will be found instead.
+
+
+#### `deathtarget`
+* **Type:** string
+* **If Set:** When monster dies, this is an extra `target` to trigger.  Works in addition to setting `target`.  The `target` will be used, e.g. if a door, then the door's `use` will happen; doors typically open on use.
+* **If Left Blank:** Nothing additional will happen (normal `target` will still work on death).
 
 # Example Monster
