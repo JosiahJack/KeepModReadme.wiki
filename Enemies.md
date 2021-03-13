@@ -1,7 +1,12 @@
 The enemies of Quake, commonly referred to as monsters, are many and varied.  Keep contains support for over 130 different enemies.  Many have alternate skins or upgraded versions such as the ogre family, death knight brigade, grunts, and enforcers.  Here, all attributes and options for how to use enemies in the Keep mod are listed and explained.  I use the term _attribute_ to describe both `key|value` pairs and spawn flag options (technically `spawnflags` is itself a `key` with a `value`).  All enemies can be placed as-is without setting or changing any attributes, including bosses.  Most other mods require special setups for their bosses but Keep allows any enemy to be used as if it were a normal monster; special boss setups are still supported.
 
+***
+
 # Common Attributes
 All enemies have certain attributes in common.  All enemies start with `monster_` in their entity's classname.
+
+`Technical Note:
+All integer and boolean types below are actually handled as floating point numbers (e.g. number with a fractional portion like 3.123 instead of just 3) by the game code.  Don't use floating point values on attributes specified as integers or you might have undefined or unexpected behavior.  Most editors should be able to help prevent this or provide a warning.  If a boolean attribute has any value other than 0 (false), it will be treated as a 1 (true).`
 
 #### `spawnflags`
 * **Type:** integer
@@ -65,7 +70,20 @@ All enemies have certain attributes in common.  All enemies start with `monster_
 
 #### `nomonstercount`
 * **Type:** boolean (0 or 1)
-* **If Set:** Enemy won't count towards the total until it is killed.  Useful for monsters in secret areas or in super secrets.
+* **If Set:** Enemy won't count towards the total until it is killed.  Useful for monsters in super secrets.
 * **If Left Blank:** Enemy counts as 1 towards the count.  If this is a denizen, will count towards the total number of denizens instead.
+
+
+#### `delaymonstercount`
+* **Type:** boolean (0 or 1)
+* **If Set:** Monster won't contribute to the total count until it is spawned.  Useful for monsters in secret areas or super secrets.
+* **If Left Blank:** Enemy counts as 1 towards the count.  If this is a denizen, will count towards the total number of denizens instead.
+
+#### `infightextra`
+* **Type:** float
+* **If Set:** When monster infights with another monster, it's damage will be multiplied by this `infightextra` value.  Can be less than 1 if you want infighting to take longer.  Cannot be less than or equal to 0 or it will be treated as if it were left blank...
+* **If Left Blank:** Will default to 1.  Normal damage will be dealt against other monsters.
+
+***
 
 # Example Monster
