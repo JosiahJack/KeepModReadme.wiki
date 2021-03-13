@@ -90,38 +90,18 @@ All integer and boolean types below are actually handled as floating point numbe
 ***
 
 # Example Monster
-|Name  |Key |Desription|Picture|
-|------|----|----------|-------|
-|Entity|<entity_name>||![Example](https://github.com/JosiahJack/Keep/blob/master/readmesrc/ogre.png)|
+|Name  |Desription|Picture|
+|------|-------------|-----------------------------------------------------------------------------|
+|Entity|<entity_name>|![Example](https://github.com/JosiahJack/Keep/blob/master/readmesrc/ogre.png)|
+|Mod   |<name_of_mod>|Description|
+|Health|##|health amount|
+|Gib Health|##|damage below 0 required to gib|
+|Pain Flinch|##|damage required to cause pain animation|
+|Drops|<content>|what enemy drops on death|
+|Description|<Interesting info that isn't described in other fields.  Example: Not actually an available entity.  Able to teleport away.>  ||
 
 |Attack Type|Attack Name|Easy Damage|Normal Damage|Hard Damage|Nightmare Damage|
 |-----------|-----------|-----------|-------------|-----------|----------------|
-|Projectile Attacks|Example Shot|Hit(Splash)|10(40)|Min-Max|||
-
-
-<table>
-    <thead>
-        <tr>
-            <th>Name</th>
-            <th>Description</th>
-            <th>Picture</th>
-        </tr>
-    </thead>
-    <tbody>
-        <tr>
-            <td rowspan=4>monster_example</td>
-            <td rowspan=2>Test A</td>
-            <td>L3 Name A</td>
-        </tr>
-        <tr>
-            <td>L3 Name B</td>
-        </tr>
-        <tr>
-            <td rowspan=2>L2 Name B</td>
-            <td>L3 Name C</td>
-        </tr>
-        <tr>
-            <td>L3 Name D</td>
-        </tr>
-    </tbody>
-</table>
+|Projectile Attacks|Example Shot|Hit(Splash)|10(40)|Min-Max shown with hyphen|Radius shown in ()|
+||Example Shot2|0(100)||||
+|Melee Attacks|Example Thwack!|3-9||||
