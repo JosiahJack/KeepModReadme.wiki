@@ -92,6 +92,5 @@ All integer and boolean types below are actually handled as floating point numbe
 # Example Monster
 |Name  |Key |Desription|Picture|
 |------|----|----------|-------|
-|Entity|<entity_name>|||
+|Entity|<entity_name>||![Example](https://github.com/JosiahJack/Keep/blob/master/readmesrc/ogre.png)|
 
-![Anaconda](https://github.com/JosiahJack/Keep/blob/master/readmesrc/anac.png)
