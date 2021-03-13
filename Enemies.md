@@ -93,4 +93,7 @@ All integer and boolean types below are actually handled as floating point numbe
 |Name  |Key |Desription|Picture|
 |------|----|----------|-------|
 |Entity|<entity_name>||![Example](https://github.com/JosiahJack/Keep/blob/master/readmesrc/ogre.png)|
+|Attack Type|Attack Name|Easy Damage|Normal Damage|Hard Damage|Nightmare Damage|
+|-----------|-----------|-----------|-------------|-----------|----------------|
+|Projectile Attacks|Example Shot|Hit(Splash)|10(40)|Min-Max|||
 
