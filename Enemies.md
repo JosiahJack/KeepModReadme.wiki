@@ -14,7 +14,7 @@ All enemies have certain attributes in common.  All enemies start with `monster_
 > * 32 : NoGFX - Only useful if 64 Delay Spawn is also set.  This prevents them from making the usual teleport sound or teleglitter effects when they spawn in.
 > * 64 : Delay Spawn - Super useful. Makes it such that monster will only spawn in when targeted.  Monster will spawn right where placed, if there's room.  Only spawns once. In standard Quake (also lovingly referred to as "vanilla"), it was necessary to have the monster standing in a place such as a separate box off to the side of the map with a `trigger_teleport` on top of them that would be `target`ed to have them teleport in to an `info_teleport_destination`.  This is no longer necessary by using this spawnflag and reduces the complexity for teleporting in monsters.
 > * 128 : Angry - This causes the monster to spawn angry at the player as if the monster had seen the player.  Usually used along with 64 Delay Spawn to have monsters teleport in angry, but also possible to have monster start angry at level start.  NOTE: This overrides the passive state of the monster and monster will always be upset at and attack the player.
-> * 256 : Not in Easy - This monster will be completely removed for Easy skill setting.
+> * 256 : Not in Easy - This monster will be completely removed for Easy skill setting. NOTE: 256, 512, 1024, and 2048 are called the Appearflags.  _Appear_ refers to whether or not the monster will be present at all, normally or delay teleported.
 > * 512 : Not in Normal - This monster will be completely removed for Normal skill setting.
 > * 1024 : Not in Hard - This monster will be completely removed for Hard and Nightmare skill setting.
 > * 2048 : Not in Deathmatch - This monster will be completely removed for specialty Deathmatch modes.  NOTE: All monsters are usually removed for normal Deathmatch.
@@ -41,7 +41,25 @@ All enemies have certain attributes in common.  All enemies start with `monster_
 
 #### `deathtarget`
 * **Type:** string
-* **If Set:** When monster dies, this is an extra `target` to trigger.  Works in addition to setting `target`.  The `target` will be used, e.g. if a door, then the door's `use` will happen; doors typically open on use.
+* **If Set:** When monster dies, this is an extra `target` to trigger.  Works in addition to setting `target`.  The `deathtarget` will be used, e.g. if a door is deathtargeted, then the door's `use` will happen; doors typically open on use.
 * **If Left Blank:** Nothing additional will happen (normal `target` will still work on death).
+
+
+#### `health`
+* **Type:** integer
+* **If Set:** This changes the monster's starting health.  Also overrides any health changes caused by spawnflags.
+* **If Left Blank:** The default monster health will be used.
+
+
+#### `exactskin`
+* **Type:** integer
+* **If Set:** This changes the monster's `skin` to use the exact value specified.  If the value is too high, most engines will default to `skin` 0.
+* **If Left Blank:** The default monster `skin` will be used and random range will be used, if the monster has it (e.g. monster_army has a few random skins)
+
+
+#### `upgrade_axe`, `upgrade_ssg`, and `upgrade_lg`
+* **Type:** boolean (0 or 1)
+* **If Set:** Monster will only appear if the player has the upgraded weapon. upgrade_axe is the Shadow Axe that can gib fallen zombies, upgrade_ssg is the Widowmaker (triple shotgun), upgrade_lg is the AD plasmagun.
+* **If Left Blank:** The monster will appear normally.
 
 # Example Monster
