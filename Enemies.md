@@ -90,18 +90,23 @@ All integer and boolean types below are actually handled as floating point numbe
 ***
 
 # Example Monster
-|Name  |Desription|Picture|
-|------|-------------|-----------------------------------------------------------------------------|
-|Entity|<entity_name>|![Example](https://github.com/JosiahJack/Keep/blob/master/readmesrc/ogre.png)|
-|Mod   |<name_of_mod>|Description|
-|Health|##|health amount|
-|Gib Health|##|damage below 0 required to gib|
-|Pain Flinch|##|damage required to cause pain animation|
-|Drops|<content>|what enemy drops on death|
-|Description|<Interesting info that isn't described in other fields.  Example: Not actually an available entity.  Able to teleport away.>  ||
+>Picture goes here>
+![Example](https://github.com/JosiahJack/Keep/blob/master/readmesrc/ogre.png)
+>Used ogre as an example
 
-|Attack Type|Attack Name|Easy Damage|Normal Damage|Hard Damage|Nightmare Damage|
-|-----------|-----------|-----------|-------------|-----------|----------------|
-|Projectile Attacks|Example Shot|Hit(Splash)|10(40)|Min-Max shown with hyphen|Radius shown in ()|
-|^^|Example Shot2|0(100)||||
-|Melee Attacks|Example Thwack!|3-9||||
+|Name  |Desription|
+|------|-------------|
+|Entity|entity name, e.g. monster_example|
+|Source Mod|name of mod|
+|Alternate Mod(s)|name of additional mods found in|
+|Health|health amount|
+|Gib Health|damage below 0 required to gib the monster into chunks|
+|Pain Flinch|damage required to cause pain animation|
+|Drops|what enemy drops on death|
+|Description|<Interesting info that isn't described in other fields.  Example: Not actually an available entity.  Able to teleport away.>  |
+
+|Attack Type|Attack Name|Description|Damage|
+|-----------|-----------|-----------|------|
+|Projectile |Example Shot|Min-Max shown with hyphen|Hit(Splash)|
+|^^|Example Shot2|Radius shown in ()'s|0(100)|
+|Melee|Example Thwack!|Does 0-3 damage per frame|3-9||
