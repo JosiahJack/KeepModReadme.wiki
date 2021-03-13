@@ -103,5 +103,5 @@ All integer and boolean types below are actually handled as floating point numbe
 |Attack Type|Attack Name|Easy Damage|Normal Damage|Hard Damage|Nightmare Damage|
 |-----------|-----------|-----------|-------------|-----------|----------------|
 |Projectile Attacks|Example Shot|Hit(Splash)|10(40)|Min-Max shown with hyphen|Radius shown in ()|
-||Example Shot2|0(100)||||
+|^^|Example Shot2|0(100)||||
 |Melee Attacks|Example Thwack!|3-9||||
