@@ -1,6 +1,8 @@
 There are numerous weapons available.  Below is a chart listing each weapon with its stats.  The impulse value given below is the internal number used by the code to switch to that weapon; this can be used via the console by entering `impulse ###` console command and replacing \### with the desired number from below to switch directly to that weapon without the need for pressing a slot's keyboard key multiple times.  Also possible to add new keybinds for specific weapons by adding `"bind" "keyhere" "impulse ###"` in your config.cfg file and changing "keyhere" to desired keyboard key.
 
-Further down is a chart listing the keyboard key defaults for each weapon 'slot' and the weapons in that slot.  Some weapons are _override_ weapons.  An override will fully replace a weapon, for instance the Shadow Axe replaces the standard Axe.
+Further down is a chart listing the keyboard key defaults for each weapon 'slot' and the weapons in that slot.
+
+Some weapons are _override_ weapons.  An override will fully replace a weapon, for instance the Shadow Axe replaces the standard Axe.  Overrides are not given by CheatCommand, refer to [Cheats] for more info.
 
 ## Weapon Info
 
@@ -24,7 +26,16 @@ Further down is a chart listing the keyboard key defaults for each weapon 'slot'
 ||weapon_||||||
 
 ## Weapon Slots
-|Keyboard Key|Slot Weapon 1|Slot Weapon 2|Slot Weapon 3|Slot Weapon 4|
+|Keyboard Key|Slot's Weapon 1|Slot's Weapon 2|Slot's Weapon 3|Slot's Weapon 4|
 |---|---|---|---|---|
-|1|Axe->Shadow Axe->Chainsaw|Grapple|Mace||
-|2|Shotgun->Blaster|Elemental Tome(Ice)|||
+|-|Example-> Override 1->Override 2|Example|Example|Unused|
+|1|Axe-> Shadow Axe-> Chainsaw|Grapple|Mace||
+|2|Shotgun-> Blaster|Elemental Tome(Ice)|||
+|3|||||
+|4|||||
+|5|||||
+|6|||||
+|7|||||
+|8|||||
+|9|||||
+|0|||||
