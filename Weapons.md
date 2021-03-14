@@ -7,7 +7,7 @@
 |Laser Cannon|weapon_laser_gun|Hipnotic|18|Fires lasers in an alternating pattern of 2 blasts at once then 1 blast.  Lasers ricochet off walls up to 3 times but lose 10% damage with each ricochet with a 15% chance of not ricocheting.  Very rapid fire.|Cells|9|
 |Lava Nailgun|weapon_lava_nailgun|Rogue, Keep|15|Lava variant of the Nailgun.  Fires red hot nails that pierce armor.  Cannot hurt Hephaestus (monster_lava_man).  Only does 9 damage against players.  Added weapon pickup for Keep mod; in rogue you would be given this once lava nails were picked up and nailgun was obtained.|Lava Nails|60|
 |Lava Super Nailgun|weapon_lava_super_nailgun|Rogue, Keep|30|Lava variant of the Perforator.  Fires red hot nails that pierce armor.  Cannot hurt Hephaestus (monster_lava_man).  Only does 18 damage against players.  Added weapon pickup for Keep mod; in rogue you would be given this once lava nails were picked up and perforator was obtained.|Lava Nails|61|
-||weapon_||||||
+|Thunderbolt|weapon_lightning|ID1|30 per 0.1 seconds|Fires a continuous stream of lightning.  Discharging in the water drains all cells and causes damage in a (35Xammo_cells)|Cells|8|
 ||weapon_||||||
 ||weapon_||||||
 ||weapon_||||||
