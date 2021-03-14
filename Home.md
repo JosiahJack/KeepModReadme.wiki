@@ -1,1 +1,1 @@
-Welcome to the KeepModReadme wiki!
+[Introduction](https://github.com/JosiahJack/KeepModReadme/wiki/.Introduction)
