@@ -1,12 +1,12 @@
 There are numerous weapons available.  Below is a chart listing each weapon with its stats.  The impulse value given below is the internal number used by the code to switch to that weapon; this can be used via the console by entering `impulse ###` console command and replacing \### with the desired number from below to switch directly to that weapon without the need for pressing a slot's keyboard key multiple times.  Also possible to add new keybinds for specific weapons by adding `"bind" "keyhere" "impulse ###"` in your config.cfg file and changing "keyhere" to desired keyboard key.
 
-Further down is a chart listing the keyboard key defaults for each weapon 'slot' and the weapons in that slot.
+Further down is a chart listing the keyboard key defaults for each weapon 'slot' and the weapons in that slot.  Some weapons are _override_ weapons.  An override will fully replace a weapon, for instance the Shadow Axe replaces the standard Axe.
 
 ## Weapon Info
 
 |Name|Entity|Source Mod|Damage|Description|Ammo|Impulse|
 |----|------|----------|------|-----------|----|-------|
-|Axe|weapon_axe|Keep|20|Weakest weapon.  Simple axe with a few different swing angles.||1|
+|Axe|weapon_axe|Keep|20|Weakest weapon.  Simple axe with a few different swing angles.  Possible to change from ID1 axe model to AD axe by setting `useold_axe` to 1 in a level's worldspawn.||1|
 |Crossbow|weapon_crossbow|ITS|100, 110|Fires either normal bolts or poison bolts.  Poison bolts cause poison debuff and do more damage.  Excellent stealth weapon since enemies can be shot without angering them.|Bolts, Poison|178|
 |Grenade Launcher|weapon_grenadelauncher|ID1|100-120(120)|Lobs an explosive that explodes in 2.5 seconds|Rockets|6|
 |Laser Cannon|weapon_laser_gun|Hipnotic|18|Fires lasers in an alternating pattern of 2 blasts at once then 1 blast.  Lasers ricochet off walls up to 3 times but lose 10% damage with each ricochet with a 15% chance of not ricocheting.  Very rapid fire.|Cells|9|
