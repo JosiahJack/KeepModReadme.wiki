@@ -110,16 +110,17 @@ All integer and boolean types below are actually handled as floating point numbe
 #### `bboxtype`
 * **Type:** integer
 * **If Set:** Overrides the monsters size.  "bbox" stands for "bounding box" and is the rectilinear, axes-locked size of the monster in the world in x, y, and z directions.  There is a catch, however, as the exact size specified only affects the bullet tracing and impact against the monster.  The monster's collision size against the world will always only ne one of 2 sizes.  The engine will round the size to the nearest one of these 2: hull1 of 32 x 32 x 56, or hull2 of 64 x 64 x 80. (Technical Note: hull0 is point size 0 x 0 x 0 used by bullets, etc.).
+
 |Bbox Name|Value|Mins, Maxs|Volume|
 |---|---|---|---|
 |Tiny|1|-16 -16 -24, 16 16 16|32 x 32 x 40|
 |Square|2|-20 -20 -20, 20 20 20|40 x 40 x 40|
 |Flat|3|-24 -24 -24, 24 24 22|48 x 48 x 46|
 |Short|4|-16 -16 -24, 16 16 32|32 x 32 x 56|
+|Tall|5|-16 -16 -24, 16 16 40|32 x 32 64|
+|XTall|6|-16 -16 -24, 16 16 64|32 x 32 x 88|
+|Wide|7|-24 -24 -24, 24 24 40|48 x 48 x 64|
 
-float BBOX_TALL = 5;		// -16 -16 -24, 16 16 40
-float BBOX_XTALL = 6;		// -16 -16 -24, 16 16 64
-float BBOX_WIDE = 7;		// -24 -24 -24, 24 24 40
 float BBOX_GIANT = 8;		// -24 -24 -24, 24 24 64
 float BBOX_WIDEFLAT = 9;	// -32 -32 -24, 32 32 24
 float BBOX_MASSIVE = 10;	// -32 -32 -24, 32 32 64
