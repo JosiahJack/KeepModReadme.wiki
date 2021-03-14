@@ -6,7 +6,7 @@ Further down is a chart listing the keyboard key defaults for each weapon 'slot'
 
 |Name|Entity|Source Mod|Damage|Description|Ammo|Impulse|
 |----|------|----------|------|-----------|----|-------|
-|Axe|weapon_axe|Keep|20|Weakest weapon.  Simple axe with a few different swing angles.  Possible to change from ID1 axe model to AD axe by setting `useold_axe` to 1 in a level's worldspawn.||1|
+|Axe|weapon_axe|Keep|20|Weakest weapon.  Simple axe with a few different swing angles.  Possible to change from ID1 axe model to AD axe by setting `useold_axe` to 1 in a level's worldspawn.|None|1|
 |Crossbow|weapon_crossbow|ITS|100, 110|Fires either normal bolts or poison bolts.  Poison bolts cause poison debuff and do more damage.  Excellent stealth weapon since enemies can be shot without angering them.|Bolts, Poison|178|
 |Grenade Launcher|weapon_grenadelauncher|ID1|100-120(120)|Lobs an explosive that explodes in 2.5 seconds|Rockets|6|
 |Laser Cannon|weapon_laser_gun|Hipnotic|18|Fires lasers in an alternating pattern of 2 blasts at once then 1 blast.  Lasers ricochet off walls up to 3 times but lose 10% damage with each ricochet with a 15% chance of not ricocheting.  Very rapid fire.|Cells|9|
@@ -24,6 +24,7 @@ Further down is a chart listing the keyboard key defaults for each weapon 'slot'
 ||weapon_||||||
 
 ## Weapon Slots
-|Keyboard Key|Weapons in Slot|
-|---|---|
-|1|Axe,Grapple,Mace|
+|Keyboard Key|Slot Weapon 1|Slot Weapon 2|Slot Weapon 3|Slot Weapon 4|
+|---|---|---|---|---|
+|1|Axe->Shadow Axe->Chainsaw|Grapple|Mace||
+|2|Shotgun->Blaster|Elemental Tome(Ice)|||
