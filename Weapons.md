@@ -8,7 +8,7 @@
 |Lava Nailgun|weapon_lava_nailgun|Rogue, Keep|15|Lava variant of the Nailgun.  Fires red hot nails that pierce armor.  Cannot hurt Hephaestus (monster_lava_man).  Only does 9 damage against players.  Added weapon pickup for Keep mod; in rogue you would be given this once lava nails were picked up and nailgun was obtained.|Lava Nails|60|
 |Lava Super Nailgun|weapon_lava_super_nailgun|Rogue, Keep|30|Lava variant of the Perforator.  Fires red hot nails that pierce armor.  Cannot hurt Hephaestus (monster_lava_man).  Only does 18 damage against players.  Added weapon pickup for Keep mod; in rogue you would be given this once lava nails were picked up and perforator was obtained.|Lava Nails|61|
 |Thunderbolt|weapon_lightning|ID1|30 per 0.1 seconds|Fires a continuous stream of lightning.  Discharging in the water drains all cells and causes damage in a (35Xammo_cells)|Cells|8|
-||weapon_||||||
+|Mjolnir's Hammer|weapon_mjolnir|Hipnotic|50, 70 to zombies, Lightning is 80 initially, then 30 every 0.2s|More powerful melee weapon that does powerful blunt force but also shoots out lightning at any nearby enemies when hit on the ground.  Lightning continues to hurt its target until the target reaches 0 health or moves out of range.  Firing in water has the same discharge effect as the lightning gun killing everything in a (35Xammo_cells) radius.|None/Cells if ground hit|177|
 ||weapon_||||||
 ||weapon_||||||
 ||weapon_||||||
