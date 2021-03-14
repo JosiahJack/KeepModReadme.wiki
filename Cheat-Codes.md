@@ -23,3 +23,4 @@ With great power comes great responsibility.  Use at your own risk!  Most of the
 |8|Select and cycle through weapons within slot 8|
 |9|Select and cycle through weapons within slot 9|
 |77|Select and cycle through weapons within slot 0|
+|249|CheatCommand. Gives all runes, full ammo of every type, full red armor, and all weapons except overrides.  Vanilla used `impulse 9` for this.|
