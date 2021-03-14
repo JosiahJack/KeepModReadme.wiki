@@ -108,10 +108,15 @@ All integer and boolean types below are actually handled as floating point numbe
 * **If Left Blank:** If monster has z-aware capability, it will adjust its aim to help it hit players better...somewhat uncannily accurately too.  Only Hunter Ogres have this ability (monster_hogre, monster_hogremac, monster_hogreham)
 
 #### `bboxtype`
-float BBOX_TINY = 1;		// -16 -16 -24, 16 16 16
-float BBOX_SQUARE = 2;		// -20 -20 -20, 20 20 20
-float BBOX_FLAT = 3;		// -24 -24 -24, 24 24 22
-float BBOX_SHORT = 4;		// -16 -16 -24, 16 16 32
+* **Type:** integer
+* **If Set:** Overrides the monsters size.  "bbox" stands for "bounding box" and is the rectilinear, axes-locked size of the monster in the world in x, y, and z directions.  There is a catch, however, as the exact size specified only affects the bullet tracing and impact against the monster.  The monster's collision size against the world will always only ne one of 2 sizes.  The engine will round the size to the nearest one of these 2: hull1 of 32 x 32 x 56, or hull2 of 64 x 64 x 80. (Technical Note: hull0 is point size 0 x 0 x 0 used by bullets, etc.).
+|Bbox Name|Value|Mins, Maxs|Volume|
+|---|---|---|---|
+|Tiny|1|-16 -16 -24, 16 16 16|32 x 32 x 40|
+|Square|2|-20 -20 -20, 20 20 20|40 x 40 x 40|
+|Flat|3|-24 -24 -24, 24 24 22|48 x 48 x 46|
+|Short|4|-16 -16 -24, 16 16 32|32 x 32 x 56|
+
 float BBOX_TALL = 5;		// -16 -16 -24, 16 16 40
 float BBOX_XTALL = 6;		// -16 -16 -24, 16 16 64
 float BBOX_WIDE = 7;		// -24 -24 -24, 24 24 40
@@ -134,7 +139,8 @@ float BBOX_JUSTICE = 23;	// -16 -16 -24, 16 16 56	Vol 32 x 32 x 80
 float BBOX_PSYDER = 24;		// -32 -32 -24, 32 32 160	Vol 64 x 64 x 184
 float BBOX_XMASSIVE = 25;	// -32 -32 -24, 32 32 80	Vol 64 x 64 x 104
 float BBOX_BRKTINY = 26;	// -12 -12 -24, 12 12 16	Vol 24 x 24 x 40
-float BBOX_SHALBOSS = 27;	// -46 -40 -24, 46 40 100   Vol 92 x 80 x 124
+|SHALBOSS|27|-46 -40 -24, 46 40 100|92 x 80 x 124|
+* **If Left Blank:** The enemy will default to its usual size.
 
 ***
 
