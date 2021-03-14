@@ -109,7 +109,7 @@ All integer and boolean types below are actually handled as floating point numbe
 
 #### `bboxtype`
 * **Type:** integer
-* **If Set:** Overrides the monsters size.  "bbox" stands for "bounding box" and is the rectilinear, axes-locked size of the monster in the world in x, y, and z directions.  There is a catch, however, as the exact size specified only affects the bullet tracing and impact against the monster.  The monster's collision size against the world will always only ne one of 2 sizes.  The engine will round the size to the nearest one of these 2: hull1 of 32 x 32 x 56, or hull2 of 64 x 64 x 80. (Technical Note: hull0 is point size 0 x 0 x 0 used by bullets, etc.).
+* **If Set:** Overrides the monsters size.  "bbox" stands for "bounding box" and is the rectilinear, axes-locked size of the monster in the world in x, y, and z directions.  There is a catch, however, as the exact size specified only affects the bullet tracing and impact against the monster.  The monster's collision size against the world will always only ne one of 2 sizes.  The engine will round the size to the nearest one of these 2: hull1 of 32 x 32 x 56, or hull2 of 64 x 64 x 88. (Technical Note: hull0 is point size 0 x 0 x 0 used by bullets, etc.).
 
 |Bbox Name|Value|Mins, Maxs|Volume|
 |---|---|---|---|
@@ -120,11 +120,11 @@ All integer and boolean types below are actually handled as floating point numbe
 |Tall|5|-16 -16 -24, 16 16 40|32 x 32 64|
 |XTall|6|-16 -16 -24, 16 16 64|32 x 32 x 88|
 |Wide|7|-24 -24 -24, 24 24 40|48 x 48 x 64|
+|Giant|8|-24 -24 -24, 24 24 64|48 x 48 88|
+|WideFlat|9|-32 -32 -24, 32 32 24|64 x 64 x 48|
+|Massive|10|-32 -32 -24, 32 32 64|64 x 64 x 88|
+|Golem|11|-24 -24 -24, 24 24 72|48 x 48 x 96|
 
-float BBOX_GIANT = 8;		// -24 -24 -24, 24 24 64
-float BBOX_WIDEFLAT = 9;	// -32 -32 -24, 32 32 24
-float BBOX_MASSIVE = 10;	// -32 -32 -24, 32 32 64
-float BBOX_GOLEM = 11;		// -24 -24 -24, 24 24 72
 float BBOX_DOG = 12;		// -20 -20 -24, 20 20 16
 float BBOX_SHADE = 13;		// -64 -64 -24, 64 64 64
 float BBOX_FISH = 14;		// -16 -16 -24, 16 16 24
@@ -137,10 +137,10 @@ float BBOX_WILLY = 20;		// -32 -32 -24, 32 32 5
 float BBOX_CYBER = 21;		// -20 -20 -36, 20 20 74
 float BBOX_ANACONDA = 22;	// -32 -32 -16, 32 32 174
 float BBOX_JUSTICE = 23;	// -16 -16 -24, 16 16 56	Vol 32 x 32 x 80
-float BBOX_PSYDER = 24;		// -32 -32 -24, 32 32 160	Vol 64 x 64 x 184
-float BBOX_XMASSIVE = 25;	// -32 -32 -24, 32 32 80	Vol 64 x 64 x 104
-float BBOX_BRKTINY = 26;	// -12 -12 -24, 12 12 16	Vol 24 x 24 x 40
-|SHALBOSS|27|-46 -40 -24, 46 40 100|92 x 80 x 124|
+|Psyder|24|-32 -32 -24, 32 32 160|64 x 64 x 184|
+|XMassive25|-32 -32 -24, 32 32 80|64 x 64 x 104|
+|BrkTiny|26|-12 -12 -24, 12 12 16|24 x 24 x 40|
+|ShalBoss|27|-46 -40 -24, 46 40 100|92 x 80 x 124|
 * **If Left Blank:** The enemy will default to its usual size.
 
 ***
