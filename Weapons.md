@@ -1,3 +1,8 @@
+There are numerous weapons available.  Below is a chart listing each weapon with its stats.  The impulse value given below is the internal number used by the code to switch to that weapon; this can be used via the console by entering `impulse \###` console command and replacing \### with the desired number from below to switch directly to that weapon without the need for pressing a slot's keyboard key multiple times.  Also possible to add new keybinds for specific weapons by adding `"bind" "keyhere" "impulse \###" in your config.cfg file.
+
+Further down is a chart listing the keyboard key defaults for each weapon 'slot' and the weapons in that slot.
+
+## Weapon Info
 
 |Name|Entity|Source Mod|Damage|Description|Ammo|Impulse|
 |----|------|----------|------|-----------|----|-------|
@@ -17,3 +22,8 @@
 ||weapon_||||||
 ||weapon_||||||
 ||weapon_||||||
+
+## Weapon Slots
+|Keyboard Key|Weapons in Slot|
+|---|---|
+|1|Axe,Grapple,Mace|
