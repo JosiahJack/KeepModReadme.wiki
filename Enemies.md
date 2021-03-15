@@ -227,3 +227,4 @@ All integer and boolean types below are actually handled as floating point numbe
 * [monster_anac Anaconda](https://github.com/JosiahJack/KeepModReadme/wiki/Enemies:-monster_anac)
 * [monster_armagon Armagon](https://github.com/JosiahJack/KeepModReadme/wiki/Enemies:-monster_armagon)
 * [monster_army Grunt](https://github.com/JosiahJack/KeepModReadme/wiki/Enemies:-monster_army)
+* [monster_army_grenade Grenadier](https://github.com/JosiahJack/KeepModReadme/wiki/Enemies:-monster_army_grenade)
