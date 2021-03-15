@@ -12,4 +12,4 @@
 
 |Attack Type|Attack Name|Description|Damage|Speed|
 |-----------|-----------|-----------|------|----|
-|Projectile |Shotgun Shot|One shot (narrow spread 0.1 0.1 0), 150 speed added per skill above 0 (e.g. 3 * 150 for nightmare)|4-16|800(150)|
+|Projectile |Shotgun Shot|One shot (narrow spread 0.1 0.1 0)|4-16|800 + (150 * skill)|
