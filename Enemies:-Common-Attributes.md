@@ -219,4 +219,4 @@ All integer and boolean types below are actually handled as floating point numbe
 ||Example Shot2|Radius shown in ()'s|0(100)|
 |Melee|Example Thwack!|Does 0-3 damage per frame|3-9||
 
-Return to [Enemies: Overview](https://github.com/JosiahJack/KeepModReadme/wiki/Enemies:-Overview)
+Return to [2.0 Enemies, Table of Contents](https://github.com/JosiahJack/KeepModReadme/wiki/Enemies:-Overview)
