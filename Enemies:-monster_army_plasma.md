@@ -9,8 +9,8 @@
 |Gib Health|-35|
 |Pain Flinch|20|
 |Drops|1 Cell|
-|Description|Strong base soldier.  Fires plasma.|
+|Description|Strong base soldier.|
 
 |Attack Type|Attack Name|Description|Damage|Speed|
 |-----------|-----------|-----------|------|----|
-|Projectile |Plasma|1 small blue plasma ball that imperfectly tracks its owner's enemy|15-20(20)|600|
+|Projectile |Plasma|1 small blue plasma ball|15-20(20)|600|
