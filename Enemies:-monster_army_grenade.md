@@ -12,4 +12,4 @@
 
 |Attack Type|Attack Name|Description|Damage|Speed|
 |-----------|-----------|-----------|------|----|
-|Projectile |Grenade Lob|1 grenade, z-aware if enabled in  `temp1`|40(40)|500 + skill * 50|
+|Projectile |Grenade Lob|1 grenade, z-aware if enabled in [settings](https://github.com/JosiahJack/KeepModReadme/wiki/Config-and-Settings) `temp1`|40(40)|500 + skill * 50|
