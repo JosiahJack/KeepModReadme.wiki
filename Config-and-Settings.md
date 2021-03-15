@@ -5,7 +5,8 @@ The various mod settings are specified in the `keep/quake.rc` file.  All of the 
 
 #### `temp1`
 * **Type:** integer used as bitmask
-* **Description:** Set by adding desired active values together.  Defaults to 132096 which is equal to 131072 + 1024for particles on by default and disable projectile shotguns by default.  Specified in quake.rc like so:
+* **Description:** Set by adding desired active values together.  Defaults to 132096 which is equal to 131072 + 1024 for particles on by default and disable projectile shotguns by default.  Specified in quake.rc like so:
+
 `temp1 132096`
 
 |Bit Value|Description|
@@ -39,3 +40,14 @@ These files are used for specific engine confirguration and keybind settings:
 * `keep/autoexec.cfg` (if present, manually user created) - Override Engine Console Commands
 
 The default keybinds for Keep are in the `keep/default.cfg` file and are overriden by the user in-game.  The override is then automatically saved by the engine to `keep/config.cfg`.  You can modify this directly in any text editor, but please do not change default.cfg in case you need it as a backup.
+
+These binds are specific to Keep, mostly for weapons:
+
+|Bind Command|Description|
+|---|---|
+|"bind" "0" "impulse 77"|Cycle through weapons in weapon slot 0|
+|"bind" "9" "impulse 9"|Cycle through weapons in weapon slot 9|
+|"bind" "l" "impulse 59"|Toggle Power Shield powerup on and off, protects from damage by using cells ammo on impact|
+|"bind" "k" "impulse 58"|Activate stored Quad powerup(Berserk Armor)|
+|"bind" "j" "impulse 57"|Activate stored Invisibility powerup(Spirit Shroud)|
+|"bind" "h" "impulse 56"|Activate stored Invulnerability powerup(Dragonhide Armor)|
