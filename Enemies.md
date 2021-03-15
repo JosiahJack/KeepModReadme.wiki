@@ -109,7 +109,7 @@ All integer and boolean types below are actually handled as floating point numbe
 
 #### `bboxtype`
 * **Type:** integer
-* **If Set:** Overrides the monsters size.  "bbox" stands for "bounding box" and is the rectilinear, axes-locked size of the monster in the world in x, y, and z directions.  There is a catch, however, as the exact size specified only affects the bullet tracing and impact against the monster.  The monster's collision size against the world will always only be one of 2 sizes.  The engine will round the size to the nearest one of these 2: hull1 of 32 x 32 x 56, or hull2 of 64 x 64 x 88. (Technical Note: hull0 is point size 0 x 0 x 0 used by bullets, etc.  The hulls are baked into the map at compile time.).
+* **If Set:** Overrides the monsters size.  "bbox" stands for "bounding box" and is the rectilinear, axes-locked size of the monster in the world in x, y, and z directions.  There is a catch, however, as the exact size specified only affects the bullet tracing and impact against the monster and player collision woth the monster.  The monster's collision size against the world will always only be one of 2 sizes.  The engine will round the size to the nearest one of these 2: hull1 of 32 x 32 x 56, or hull2 of 64 x 64 x 88. (Technical Note: hull0 is point size 0 x 0 x 0 used by bullets, etc.  The hulls are baked into the map at compile time.).
 
 |Bbox Name|Value|Mins, Maxs|Volume|
 |---|---|---|---|
@@ -132,9 +132,9 @@ All integer and boolean types below are actually handled as floating point numbe
 |Wyrm|17|-112 -112 -24, 112 112 112|224 x 224 x 136|
 |Ryu|18|-56 -56 -24, 56 56 56|112 x 112 x 80|
 |Hydra|19|-20 -20 -16, 20 20 16|40 x 40 x 32|
-|Willy|20|-32 -32 -24, 32 32 5||
-|Cyber|21|-20 -20 -36, 20 20 74||
-|Anaconda|22|-32 -32 -16, 32 32 174||
+|Willy|20|-32 -32 -24, 32 32 5|64 x 64 x 29|
+|Cyber|21|-20 -20 -36, 20 20 74|40 x 40 x 110|
+|Anaconda|22|-32 -32 -16, 32 32 174|64 x 64 x 190|
 |Justice|23|-16 -16 -24, 16 16 56|32 x 32 x 80|
 |Psyder|24|-32 -32 -24, 32 32 160|64 x 64 x 184|
 |XMassive|25|-32 -32 -24, 32 32 80|64 x 64 x 104|
