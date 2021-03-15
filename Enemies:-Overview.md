@@ -6,5 +6,5 @@ The enemies of Quake, commonly referred to as monsters, are many and varied.  Ke
 * [monster_anac Anaconda](https://github.com/JosiahJack/KeepModReadme/wiki/Enemies:-monster_anac)
 * [monster_armagon Armagon](https://github.com/JosiahJack/KeepModReadme/wiki/Enemies:-monster_armagon)
 * [monster_army Grunt](https://github.com/JosiahJack/KeepModReadme/wiki/Enemies:-monster_army)
-* [momster_army_grenade Grenadier](https://github.com/JosiahJack/KeepModReadme/wiki/Enemies:-monster_army_grenade)
+* [monster_army_grenade Grenadier](https://github.com/JosiahJack/KeepModReadme/wiki/Enemies:-monster_army_grenade)
 * [monster_army_plasma Electrocutioner](https://github.com/JosiahJack/KeepModReadme/wiki/Enemies:-monster_army_plasma)
