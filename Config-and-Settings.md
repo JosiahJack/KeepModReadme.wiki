@@ -47,7 +47,11 @@ These binds are specific to Keep, mostly for weapons:
 |---|---|
 |"bind" "0" "impulse 77"|Cycle through weapons in weapon slot 0|
 |"bind" "9" "impulse 9"|Cycle through weapons in weapon slot 9|
-|"bind" "l" "impulse 59"|Toggle Power Shield powerup on and off, protects from damage by using cells ammo on impact|
+|"bind" "l" "impulse 59"|Toggle Power Shield powerup on and off, if collected.  Protects from damage by using cells ammo on impact|
 |"bind" "k" "impulse 58"|Activate stored Quad powerup(Berserk Armor)|
 |"bind" "j" "impulse 57"|Activate stored Invisibility powerup(Spirit Shroud)|
 |"bind" "h" "impulse 56"|Activate stored Invulnerability powerup(Dragonhide Armor)|
+|bind "e" "impulse 159"|Use key.  Used by purchase triggers|
+|bind "b" "impulse 143"|Display coins collected in centerprint|
+|bind "n" "impulse 144"|Display bones/gibs collected in centerprint (Versus mutliplayer only, and only for players on the monster team)|
+|bind "g" "impulse 146"|Toggle flashlight on and off, if collected|
