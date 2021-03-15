@@ -143,12 +143,12 @@ All integer and boolean types below are actually handled as floating point numbe
 
 * **If Left Blank:** The enemy will default to its usual size.
 
-#### gibondeath
+#### `gibondeath`
 * **Type:** boolean (0 or 1)
 * **If Set:** The enemy will burst into gibs when killed, if it supports gibbing.  Some monsters cannot be gibbed or have special deaths auch as monster_tarbaby or monster_skullwiz who explode and fade respectively.
 * **If Left Blank:** The enemy will die normally.
 
-#### bodyfadeaway
+#### `bodyfadeaway`
 * **Type:** integer
 * **If Set:** Changes the default time for the body to fade and dissappear after killed.
 * **If Left Blank:** The enemy will die normally.
