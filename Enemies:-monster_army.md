@@ -12,4 +12,4 @@
 
 |Attack Type|Attack Name|Description|Damage|Speed|
 |-----------|-----------|-----------|------|----|
-|Projectile |Shotgun Shot|One shot (narrow spread 0.1 0.1 0)|4-16|800 + (150 * skill)|
+|Projectile |Shotgun Shot|4 traces per shot (projectiles if enabled in temp1 [settings] variable) (narrow spread 0.1 0.1 0)|4-16|800 + (150 * skill)|
