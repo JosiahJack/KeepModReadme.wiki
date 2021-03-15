@@ -222,9 +222,3 @@ All integer and boolean types below are actually handled as floating point numbe
 |Projectile |Example Shot|Min-Max shown with hyphen|Hit(Splash)|
 ||Example Shot2|Radius shown in ()'s|0(100)|
 |Melee|Example Thwack!|Does 0-3 damage per frame|3-9||
-
-# CHAPTERS
-* [monster_anac Anaconda](https://github.com/JosiahJack/KeepModReadme/wiki/Enemies:-monster_anac)
-* [monster_armagon Armagon](https://github.com/JosiahJack/KeepModReadme/wiki/Enemies:-monster_armagon)
-* [monster_army Grunt](https://github.com/JosiahJack/KeepModReadme/wiki/Enemies:-monster_army)
-* [monster_army_grenade Grenadier](https://github.com/JosiahJack/KeepModReadme/wiki/Enemies:-monster_army_grenade)
