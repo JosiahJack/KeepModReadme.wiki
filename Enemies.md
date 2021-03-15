@@ -109,7 +109,7 @@ All integer and boolean types below are actually handled as floating point numbe
 
 #### `bboxtype`
 * **Type:** integer
-* **If Set:** Overrides the monsters size.  "bbox" stands for "bounding box" and is the rectilinear, axes-locked size of the monster in the world in x, y, and z directions.  There is a catch, however, as the exact size specified only affects the bullet tracing and impact against the monster.  The monster's collision size against the world will always only ne one of 2 sizes.  The engine will round the size to the nearest one of these 2: hull1 of 32 x 32 x 56, or hull2 of 64 x 64 x 88. (Technical Note: hull0 is point size 0 x 0 x 0 used by bullets, etc.).
+* **If Set:** Overrides the monsters size.  "bbox" stands for "bounding box" and is the rectilinear, axes-locked size of the monster in the world in x, y, and z directions.  There is a catch, however, as the exact size specified only affects the bullet tracing and impact against the monster.  The monster's collision size against the world will always only be one of 2 sizes.  The engine will round the size to the nearest one of these 2: hull1 of 32 x 32 x 56, or hull2 of 64 x 64 x 88. (Technical Note: hull0 is point size 0 x 0 x 0 used by bullets, etc.  The hulls are baked into the map at compile time.).
 
 |Bbox Name|Value|Mins, Maxs|Volume|
 |---|---|---|---|
@@ -124,15 +124,14 @@ All integer and boolean types below are actually handled as floating point numbe
 |WideFlat|9|-32 -32 -24, 32 32 24|64 x 64 x 48|
 |Massive|10|-32 -32 -24, 32 32 64|64 x 64 x 88|
 |Golem|11|-24 -24 -24, 24 24 72|48 x 48 x 96|
-
-float BBOX_DOG = 12;		// -20 -20 -24, 20 20 16
-float BBOX_SHADE = 13;		// -64 -64 -24, 64 64 64
-float BBOX_FISH = 14;		// -16 -16 -24, 16 16 24
-float BBOX_FISHS = 15;		// -12 -12 -16, 12 12 16
-float BBOX_EEL = 16;		// -16 -16 -16, 16 16 16
-float BBOX_WYRM = 17;		// -112 -112 -24, 112 112 112
-float BBOX_RYU = 18;		// -56 -56 -24, 56 56 56
-float BBOX_HYDRA = 19;		// -20 -20 -16, 20 20 16
+|Dog|12|-20 -20 -24, 20 20 16|40 x 40 x 40|
+|Shade|13|-64 -64 -24, 64 64 64|128 x 128 x 88|
+|Fish|14|-16 -16 -24, 16 16 24|32 x 32 x 40|
+|FishSmall|15|-12 -12 -16, 12 12 16|24 x 24 x 32|
+|Eel|16|-16 -16 -16, 16 16 16|32 x 32 x 32|
+|Wyrm|17|-112 -112 -24, 112 112 112|224 x 224 x 136|
+|Ryu|18|-56 -56 -24, 56 56 56|112 x 112 x 80|
+|Hydra|19|-20 -20 -16, 20 20 16|40 x 40 x 32|
 float BBOX_WILLY = 20;		// -32 -32 -24, 32 32 5
 float BBOX_CYBER = 21;		// -20 -20 -36, 20 20 74
 float BBOX_ANACONDA = 22;	// -32 -32 -16, 32 32 174
