@@ -132,14 +132,15 @@ All integer and boolean types below are actually handled as floating point numbe
 |Wyrm|17|-112 -112 -24, 112 112 112|224 x 224 x 136|
 |Ryu|18|-56 -56 -24, 56 56 56|112 x 112 x 80|
 |Hydra|19|-20 -20 -16, 20 20 16|40 x 40 x 32|
-float BBOX_WILLY = 20;		// -32 -32 -24, 32 32 5
-float BBOX_CYBER = 21;		// -20 -20 -36, 20 20 74
-float BBOX_ANACONDA = 22;	// -32 -32 -16, 32 32 174
-float BBOX_JUSTICE = 23;	// -16 -16 -24, 16 16 56	Vol 32 x 32 x 80
+|Willy|20|-32 -32 -24, 32 32 5||
+|Cyber|21|-20 -20 -36, 20 20 74||
+|Anaconda|22|-32 -32 -16, 32 32 174||
+|Justice|23|-16 -16 -24, 16 16 56|32 x 32 x 80|
 |Psyder|24|-32 -32 -24, 32 32 160|64 x 64 x 184|
-|XMassive25|-32 -32 -24, 32 32 80|64 x 64 x 104|
+|XMassive|25|-32 -32 -24, 32 32 80|64 x 64 x 104|
 |BrkTiny|26|-12 -12 -24, 12 12 16|24 x 24 x 40|
 |ShalBoss|27|-46 -40 -24, 46 40 100|92 x 80 x 124|
+
 * **If Left Blank:** The enemy will default to its usual size.
 
 ***
