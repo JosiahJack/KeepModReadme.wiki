@@ -183,6 +183,21 @@ All integer and boolean types below are actually handled as floating point numbe
 * **If Set:** Time after player has been lost out of sight before the monster forgets the player and returns to being passive and non-angry.
 * **If Left Blank:** The enemy will not forget the player until after 999999 seconds (about 4.6 hours).
 
+#### `angles`
+* **Type:** vector
+* **If Set:** Pitch Yaw Roll for viewing angle.  For instance 0 90 0 to face "north".  Set the middle value to -1 for random facing orientation, e.g. 0 -1 0.  Pitch and Roll are otherwise not used.
+* **If Left Blank:** The enemy will orient based on `angle` if set by the map editor.
+
+#### `jumpdist`
+* **Type:** vector
+* **If Set:** Jump distance defaults for monsters that have jumping behavior (e.g. monster_voreling). Specified as X Y Z with spaces between.  X = distance, Y = height.
+* **If Left Blank:** The enemy will jump with its defaults.
+
+#### `jumprange`
+* **Type:** vector
+* **If Set:** Range at which the monster will attempt a jump attack - x y 0, for example 200 300 0, which means the monster will attempt jumps when the player is between 200 and 300 units from it.
+* **If Left Blank:** The enemy will jump with its defaults.
+
 
 ***
 
