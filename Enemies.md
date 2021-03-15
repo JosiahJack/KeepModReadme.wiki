@@ -149,9 +149,39 @@ All integer and boolean types below are actually handled as floating point numbe
 * **If Left Blank:** The enemy will die normally.
 
 #### `bodyfadeaway`
-* **Type:** integer
-* **If Set:** Changes the default time for the body to fade and dissappear after killed.
-* **If Left Blank:** The enemy will die normally.
+* **Type:** float
+* **If Set:** Changes the default time for the body to fade and dissappear after killed.  Time = 10 + ((random between 0 and 1) * `bodyfadeaway`.  If the worldspawn's `bodyfadeaway` is set to greater than 0, that will override this setting and default to 10 to 15 seconds.
+* **If Left Blank:** The enemy's body will fade after 999999 seconds (about 4.6 hours), unless the map's worldspawn `bodyfadeaway` is greater than 0.
+
+#### `turrethealth`
+* **Type:** float (0.0 to 1.0)
+* **If Set:** What percentage of health should be remaining before a monster that is acting as a turret is released from turret mode and begins to chase the player.  Useful for perched ogres who are in turret mode (stationary, projectile attackers), who you then want to jump down and chase the player after the player has hurt them.  Monster will remain stationary until health = health * `turrethealth`.  Monsters not in turret mode will ignore this value.
+* **If Left Blank:** Monsters in turret mode will remain stationary until dead.  Monsters not in turret mode will ignore this value.
+
+#### `turrettarget`
+* **Type:** string
+* **If Set:** Set to the name of a target to activate when the monster's health falls below health * `turrethealth`.  Useful if you want to have the environment react to a monster who is no longer in turret mode (stationary, projectile attacker), such as a door opening or a breakable breaking as the monster gets angry and bursts forth.  Monsters not in turret mode will ignore this value.
+* **If Left Blank:** Monsters released from turret mode will not trigger anything then.  Monsters not in turret mode will ignore this value.
+
+#### `cooponly`
+* **Type:** boolean (0 or 1)
+* **If Set:** The enemy will only be present in coop, regardless of skill setting.  Skill settings Appearflags are still respected if coop is active and monsters who are set to remove on that skill will still be removed.
+* **If Left Blank:** The enemy will appear normally.
+
+#### `passive_state`
+* **Type:** boolean (0 or 1)
+* **If Set:** The enemy will not attack the player on sight and only attack if provoked or if they see the player attack another monster.
+* **If Left Blank:** The enemy will behave and get angry normally when they see the player.
+
+#### `passive_resethp`
+* **Type:** boolean (0 or 1)
+* **If Set:** Reset health to full when returning to passive.  After the player has been lost out of sight, the monster will return to being passive.  Useful for magical guardians who have a tether point set, but a tether is not required.
+* **If Left Blank:** The enemy's health will never reset.
+
+#### `passive_resettimer`
+* **Type:** float
+* **If Set:** Time after player has been lost out of sight before the monster forgets the player and returns to being passive and non-angry.
+* **If Left Blank:** The enemy will not forget the player until after 999999 seconds (about 4.6 hours).
 
 
 ***
