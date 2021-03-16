@@ -13,4 +13,4 @@
 
 |Attack Type|Attack Name|Description|Damage|Speed|
 |-----------|-----------|-----------|------|----|
-|Projectile |Shotgun Shot|4 traces per shot (projectiles if enabled in temp1 [Settings](https://github.com/JosiahJack/KeepModReadme/wiki/Config-and-Settings) variable) (narrow spread 0.1 0.1 0)|4-16|800 + (150 * skill)|
+|Projectile |Shotgun Shot|4 traces per shot (projectiles if enabled in temp1 [Settings](https://github.com/JosiahJack/KeepModReadme/wiki/8.0-Config-and-Settings) variable) (narrow spread 0.1 0.1 0)|4-16|800 + (150 * skill)|
