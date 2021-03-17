@@ -13,5 +13,5 @@
 |Spawnflag 8192|Fires lava nails.|
 
 |Attack Type|Attack Name|Description|Damage|
-|-----------|-----------|-----------|------|----|
+|-----------|-----------|-----------|------|
 |Projectile |Nailgun Barrage|4 shots per barrage|9 each|
