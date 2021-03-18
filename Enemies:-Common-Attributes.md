@@ -194,6 +194,19 @@ All integer and boolean types below are actually handled as floating point numbe
 * **If Set:** Range at which the monster will attempt a jump attack - x y 0, for example 200 300 0, which means the monster will attempt jumps when the player is between 200 and 300 units from it.
 * **If Left Blank:** The enemy will jump with its defaults.
 
+### Special Overrides
+These are attributes not listed on the fgd and are meant for special use cases or testing.  It is highly recommended to _not_ use these values since it can confuse players when, for instance, enemies simpy won't die if their health is made to be higher than normal.  Could also have a use in a special bonus level to make all enemies have only 1 health.
+
+#### `health`
+* **Type:** float
+* **If Set:** Changes the enemy's health to be this value.  Setting to less than or equal to zero will be the same as if left blank.
+* **If Left Blank:** The enemy will have its default health and be predictable and satisfying.
+
+#### `deathstring`
+* **Type:** string
+* **If Set:** Changes the message displayed when the player is killed by this enemy.  Should always have a space as the first character and also highly recommended to include the monster's name.  Example: ` was tusk-skewered by a raging Wildebeast.`
+* **If Left Blank:** The enemy will have its default message and netname displayed within.  Some enemies randomize between a few different appropriate messages.
+
 
 ***
 
