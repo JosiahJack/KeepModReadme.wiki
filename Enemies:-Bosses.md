@@ -10,6 +10,6 @@ Any monster can be a boss, it merely depends on the context. It is also possible
 * This listing is meant to provide a helpful understanding of the possible end battles available in Keep without having to read through every available monster in the very long full list.  It isn't always obvious that a monster was intended or can be suitable as a boss.
 
 # Boss List
-Note: This listing is of monsters historically used as bosses, for a comprehensive listing of all monsters, refer to the listing in [Enemies, Table of Contents.](https://github.com/JosiahJack/KeepModReadme/wiki/2.0-Enemies)
+Note: This listing is of monsters historically used as bosses, for a comprehensive listing of all monsters, refer to the listing in [Enemies, Table of Contents.](https://github.com/JosiahJack/KeepModReadme/wiki/2.0-Enemies/#Table-of-contents)
 * [Anaconda](https://github.com/JosiahJack/KeepModReadme/wiki/monster_anac)
 * [Armagon](https://github.com/JosiahJack/KeepModReadme/wiki/monster_armagon)
