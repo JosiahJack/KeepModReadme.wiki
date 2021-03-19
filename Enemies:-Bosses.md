@@ -37,21 +37,20 @@ Note: This listing is of monsters historically used as bosses, for a comprehensi
 * Warlord
 * Ice Golem
 * Judicator
-* Sword of Justice
+* Sword of Justice (aka Prospero?)
 * Hephaestus
 * Vomitus Meatwad
 * Minotaur (aka Garoch aka Shuffler aka Yakman)
 * Guardian
 * Mummy
 * Warlock
-* Demon Magus (aka Troglodyte)
+* Demon Magus (aka Troglodyte aka Faustus)
 * Nightshade
 * Scragmother
 * Shub-Niggurath (teledeath only, passive)
 * Shub-Niggurath (normal weapon killable, attacks)
 * Shub-Niggurath (upsidedown, normal weapon killable, attacks)
 * Shub-Niggurath Tentacle
-* Mhorbo (on player's side though)
 * Dragon King
 * Seeker
 * Vore Queen
@@ -65,3 +64,16 @@ Note: This listing is of monsters historically used as bosses, for a comprehensi
 * Vermis
 * Wraith (nonminions AD variant)
 * Zerstorer
+
+### TBD
+* Inquisitor
+* Nyarchon
+* Death
+* Famine
+* Pestilence
+* War
+* Nyarlathotep
+* Trickster
+* Nehahra
+* Revenant Pharoah
+* Mhorbo (on player's side though)
