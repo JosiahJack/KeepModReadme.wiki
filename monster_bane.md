@@ -13,7 +13,8 @@
 |Attack Type|Attack Name|Description|Damage|
 |-----------|-----------|-----------|------|
 |Projectile||||
-|Special|Jump Down|If  further away than 100 units, closer than 1000, and ememy is 20 units or more lower, jump down||
+|Special|Jump Down|If  further away than 100 units, closer than 1000, and ememy is 20 units or more lower, jump down.  If enemy is 20 units or more above, go into Magic E||
+||Magic A|Spawn a lightning strike at player position||
 |Melee     |Slice|Slice with sword, damage over 4 frames, first frame does extra 10-15|10-27|
 |     |Smash|Slice with sword, damage over 5 frames, first frame does extra 10-15|10-30|
 |     |Charge Whack|Slice with sword, damage over 6 frames, first and last frame does extra 10-15|20-48|
