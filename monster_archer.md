@@ -13,4 +13,4 @@
 
 |Attack Type|Attack Name|Description|Damage|Speed|
 |-----------|-----------|-----------|------|----|
-|Projectile |Arrow Shot|1 arrow lobbed|15|1000|
+|Projectile |Arrow Shot|1 arrow launched|15|1000|
