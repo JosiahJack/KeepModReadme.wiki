@@ -8,7 +8,7 @@
 |Health|2000|
 |Gib Health|-90|
 |Pain Flinch|120|
-|Description|Captain of one of the Fallen Kingdoms.  Typically arrives with a personal army of knights, fiends, and other foul beasts.  Melee charges twice as fast as typical death knights.  Strafes on occasion while running and leaves shadowy ghost trails of itself.  Does not spawn clones or go into rage on easy.  Rages at half health on normal and 66% health on hard/nightmare.  Spawns clones on dificulty greater than 0 (Easy), clone health is 500 on normal and 666 on hard/nightmare.|
+|Description|Captain of one of the Fallen Kingdoms.  Typically arrives with a personal army of knights, fiends, and other foul beasts.  Melee charges twice as fast as typical death knights.  Strafes on occasion while running and leaves shadowy ghost trails of itself.  Does not spawn clones or go into rage on easy.  Rages at half health on normal and 66% health on hard/nightmare.  Spawns clones on dificulty greater than 0 (Easy), clone health is 500 on normal and 666 on hard/nightmare.  Goes through the 3 melee attacks in sequence as listed below (top to bottom).|
 
 |Attack Type|Attack Name|Description|Damage|
 |-----------|-----------|-----------|------|
