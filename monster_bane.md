@@ -8,11 +8,12 @@
 |Health|2000|
 |Gib Health|-90|
 |Pain Flinch|120|
-|Description|Captain of one of the Fallen Kingdoms.  Typically arrives with a personal army of knights, fiends, and other foul beasts.  Melee charges twice as fast as typical death knights.  Strafes on occasion while running and leaves shadowy ghost trails of itself.  Does not spawn clones or go into rage on easy.  Rages at half health on normal and 66% health on hard/nightmare.  Rage is Magic E effects.  Spawns clones on dificulty greater than 0 (Easy), clone health is 500 on normal and 666 on hard/nightmare.  Goes through the 3 melee attacks in sequence as listed below (top to bottom).|
+|Description|Captain of one of the Fallen Kingdoms.  Typically arrives with a personal army of knights, fiends, and other foul beasts.  Melee charges twice as fast as typical death knights.  Strafes on occasion while running and leaves shadowy ghost trails of itself.  Does not spawn clones or go into rage on easy.  Rages at half health on normal and 66% health on hard/nightmare.  Rage is Magic E effects.  Spawns "clones" on dificulty greater than 0 (Easy) when entering Rage, when falling below health of 500 on normal and 666 on hard/nightmare the Bane aill ensure its health is equal to the thresshold and create clones.  Clones are merely visual temporary ghost images of self left in a trail during strafe; they do nothing except dissappear after #secs.  Goes through the 3 melee attacks in sequence as listed below (top to bottom).|
 
 |Attack Type|Attack Name|Description|Damage|
 |-----------|-----------|-----------|------|
-|Projectile||||
+|Projectile|Magic B|Meteor launch straight||
+||Magic C|Meteor fan-pattern barrage (similar to death knight magic||
 |Special|Jump Down|If  further away than 100 units, closer than 1000, and ememy is 20 units or more lower, jump down with speed 600 forward, 250 up.  If enemy is 20 units or more above, go into Magic E.|40-50 on touch during jump|
 ||Magic A|Spawn storm while swinging sword.|20-30 for melee|
 ||Magic D|Ressurect nearby dead monster corpses.||
