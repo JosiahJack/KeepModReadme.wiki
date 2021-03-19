@@ -12,4 +12,7 @@
 
 |Attack Type|Attack Name|Description|Damage|
 |-----------|-----------|-----------|------|
-Melee|Hack A|swing axe|3|
+|Melee|Hack Run A|swing axe, damage over 3 frames|0-6|
+|Melee|Hack Run B|swing axe, damage over 3 frames|0-6|
+|Melee|Hack Run C|swing axe, damage over 3 frames|0-6|
+|Melee|Hack Run D|swing axe, damage over 3 frames|0-6|
