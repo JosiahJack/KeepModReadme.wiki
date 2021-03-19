@@ -12,8 +12,8 @@
 
 |Attack Type|Attack Name|Description|Damage|
 |-----------|-----------|-----------|------|
-|Projectile|Magic B|Meteor launch straight||
-||Magic C|Meteor fan-pattern barrage (similar to death knight magic||
+|Projectile|Magic B|4 Meteor launch straight||
+||Magic C|6 Meteor launch in fan-pattern barrage (similar to death knight magic||
 |Special|Jump Down|If  further away than 100 units, closer than 1000, and ememy is 20 units or more lower, jump down with speed 600 forward, 250 up.  If enemy is 20 units or more above, go into Magic E.|40-50 on touch during jump|
 ||Magic A|Spawn storm while swinging sword.|20-30 for melee|
 ||Magic D|Ressurect nearby dead monster corpses.||
