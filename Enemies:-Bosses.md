@@ -13,3 +13,23 @@ Any monster can be a boss, it merely depends on the context. It is also possible
 Note: This listing is of monsters historically used as bosses, for a comprehensive listing of all monsters, refer to the listing in [Enemies, Table of Contents.](https://github.com/JosiahJack/KeepModReadme/wiki/2.0-Enemies/#Table-of-contents)
 * [Anaconda](https://github.com/JosiahJack/KeepModReadme/wiki/monster_anac)
 * [Armagon](https://github.com/JosiahJack/KeepModReadme/wiki/monster_armagon)
+* Balrog
+* Bane
+* Baron
+* Fire Baron
+* Earth Baron
+* Wind Baron
+* Water Baron
+* Boglord
+* Fire Shambler
+* Chthon (lightning event killable)
+* Chthon (normal weapon killable)
+* Chthon (firetop boss)
+* Slime Chthon (normal weapon killable)
+* Cyberdemon
+* Dark Lord
+* Death Lord
+* Brigade Commander (aka Fury Boss)
+* Dragon
+* Sculptor (aka Eidolon)
+* the
