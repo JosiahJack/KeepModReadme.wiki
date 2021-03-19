@@ -7,7 +7,7 @@
 |Source Mod|Keep|
 |Health|900|
 |Pain Flinch|60|
-|Description|Durin's Bane, an ancient creature of shadow and flame, fallen under the deception of Melkor.  Of the Maiar.  Desires to pass you.  Set spawmflag 2 Statue for statue version; target to awaken.|
+|Description|Durin's Bane, an ancient creature of shadow and flame, fallen under the deception of Melkor.  Of the Maiar.  Desires to pass you.  Set spawnflag 2 Statue for statue version; target to awaken.|
 
 |Attack Type|Attack Name|Description|Damage|
 |-----------|-----------|-----------|------|
