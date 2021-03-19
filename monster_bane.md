@@ -8,7 +8,7 @@
 |Health|2000|
 |Gib Health|-90|
 |Pain Flinch|120|
-|Description|Captain of one of the Fallen Kingdoms.  Typically arrives with a personal army of knights, fiends, and other foul beasts.  Melee charges twice as fast as typical death knights.|
+|Description|Captain of one of the Fallen Kingdoms.  Typically arrives with a personal army of knights, fiends, and other foul beasts.  Melee charges twice as fast as typical death knights.  Strafes on occasion while running and leaves shadowy ghost trails of itself.|
 
 |Attack Type|Attack Name|Description|Damage|
 |-----------|-----------|-----------|------|
