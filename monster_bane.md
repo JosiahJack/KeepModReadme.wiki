@@ -14,6 +14,5 @@
 |-----------|-----------|-----------|------|
 |Projectile||||
 |Melee     |Slice|Slice with sword, damage over 4 frames, first frame does extra 10-15|10-27|
-|     |Smash|Slice with sword, damage over 4 frames, first frame does extra 10-15|10-27|
-|     |S|Slice with sword, damage over 4 frames, first frame does extra 10-15|10-27|
-|     |Slice|Slice with sword, damage over 4 frames, first frame does extra 10-15|10-27|
+|     |Smash|Slice with sword, damage over 5 frames, first frame does extra 10-15|10-30|
+|     |Charge Whack|Slice with sword, damage over 6 frames, first and last frame does extra 10-15|20-48|
