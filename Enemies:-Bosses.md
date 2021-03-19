@@ -14,7 +14,7 @@ Note: This listing is of monsters historically used as bosses, for a comprehensi
 * [Anaconda](https://github.com/JosiahJack/KeepModReadme/wiki/monster_anac)
 * [Armagon](https://github.com/JosiahJack/KeepModReadme/wiki/monster_armagon)
 * Balrog
-* Bane
+* [Bane](https://github.com/JosiahJack/KeepModReadme/wiki/monster_bane)
 * Baron
 * Fire Baron
 * Earth Baron
