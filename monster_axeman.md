@@ -18,7 +18,7 @@
 |Melee|Hack Run D|swing axe, damage over 2 frames|0-6|
 
 # Forest Thug
-Set `exactskin` to 1 or 2.
+Set `exactskin` to 1 or 2.  Only changes `deathstring` to `" was bushwhacked by a Forest Thug\n"`.
 
 1.
 ![skin1](https://github.com/JosiahJack/Keep/blob/master/readmesrc/knight_axe1.png)
