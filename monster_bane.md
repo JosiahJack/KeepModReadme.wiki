@@ -13,4 +13,7 @@
 |Attack Type|Attack Name|Description|Damage|
 |-----------|-----------|-----------|------|
 |Projectile||||
-|Melee     ||||
+|Melee     |Slice|Slice with sword, damage over 4 frames, first frame does extra 10-15|10-27|
+|     |Smash|Slice with sword, damage over 4 frames, first frame does extra 10-15|10-27|
+|     |S|Slice with sword, damage over 4 frames, first frame does extra 10-15|10-27|
+|     |Slice|Slice with sword, damage over 4 frames, first frame does extra 10-15|10-27|
