@@ -13,7 +13,7 @@
 |Attack Type|Attack Name|Description|Damage|
 |-----------|-----------|-----------|------|
 |Projectile||||
-|Special|Jump Down|If  further away than 100 units, closer than 1000, and ememy is 20 units or more lower, jump down with speed 600 forward, 250 up.  If enemy is 20 units or more above, go into Magic E.||
+|Special|Jump Down|If  further away than 100 units, closer than 1000, and ememy is 20 units or more lower, jump down with speed 600 forward, 250 up.  If enemy is 20 units or more above, go into Magic E.|40-50 on touch during jump|
 ||Magic A|Spawn storm while swinging sword.|20-30 for melee|
 |Melee     |Slice|Slice with sword, damage over 4 frames, first frame does extra 10-15|10-27|
 |     |Smash|Slice with sword, damage over 5 frames, first frame does extra 10-15|10-30|
