@@ -13,7 +13,7 @@ Any monster can be a boss, it merely depends on the context. It is also possible
 Note: This listing is of monsters historically used as bosses, for a comprehensive listing of all monsters, refer to the listing in [Enemies, Table of Contents.](https://github.com/JosiahJack/KeepModReadme/wiki/2.0-Enemies/#Table-of-contents)
 * [Anaconda](https://github.com/JosiahJack/KeepModReadme/wiki/monster_anac)
 * [Armagon](https://github.com/JosiahJack/KeepModReadme/wiki/monster_armagon)
-* Balrog
+* [Balrog](https://github.com/JosiahJack/KeepModReadme/wiki/monster_balrog)
 * [Bane](https://github.com/JosiahJack/KeepModReadme/wiki/monster_bane)
 * Baron
 * Fire Baron
