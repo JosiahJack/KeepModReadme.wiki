@@ -13,13 +13,13 @@ Shrines have a god associated with them and a mapper specified `message` centerp
 
 Or
 
-`god of type Shrine has lost`
-`influence, gain blessing`
+`god of type Shrine has lost
+influence, gain blessing`
 
 Example:
 
-`Elbereth of Earth Shrine has`
-`blessed you with Elven Sight`
+`Elbereth of Earth Shrine has
+blessed you with Elven Sight`
 
 |Shrine Type|Rune Sign|Respect Blessing|Desecration Blessing|Theme Requirements|Recommended Decorations|
 |---|---|---|---|---|---|
