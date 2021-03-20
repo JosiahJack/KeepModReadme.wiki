@@ -33,11 +33,11 @@ Blessings are always the same according to below, but the response to actions is
 
 |Shrine Type|Rune Sign|Respect Blessing|Desecration Blessing|Theme Requirements|Recommended Decorations|
 |---|---|---|---|---|---|
-|Earth|Green|||Dirt and stone|Wood crates, barrels, mushrooms, slime|
+|Earth|Green|Become as stone, grants aura that rapidly provides armor to nearby players and player followers and removes poison buffs, 1 armor per every 0.3 secs.|Gives full red armor and map lasting environmental protection against slime and poison, but aura is lost.|Dirt and stone|Wood crates, barrels, mushrooms, slime|
 |Water|Blue|||Grass and stone, must have pool|Vines, drips, pots|
 |Air|White|||Wood|Incense smoke, bowls|
 |Fire|Lit Red|||Metal, lava pool|flames and braziers, but not on table structure|
-|Blood|Dark Red|Rapid healing aura activated within distance of shrine. Heals nearby players and player followers 1 health every 0.2 secs.|Grants maximum overhealth of 250, rots down like megahealth. Aura broken.|City floor and bricks, blood trough|Spikes and gibs|
+|Blood|Dark Red|Blood of ancients courses through you. Rapid healing aura. Heals nearby players and player followers 1 health every 0.3 secs.|Grants maximum overhealth of 250, rots down like megahealth. Aura broken.|City floor and bricks, blood trough|Spikes and gibs|
 |Spirit|Purple|||Marble, stainglass, purple pool|purple smoke, magic glitter, bubbles|
 
 .
