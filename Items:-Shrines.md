@@ -8,6 +8,8 @@ Blessings are only granted for that level.
 
 All shrines must have at least one candle placed mostly centered on a 32 high table structure with a thin `trigger_once` that is sized 8x32x32, with the trigger thinnest at the table front, touching the table, trigger top surface flush with tabletop, and trigger centered with the table.  The `trigger_once` must target an `info_shrine` with a respect type, while the table shall be a `func_breakable` that targets an `info_shrine` with a desecrate type set. Shrine theming should be consistent with the guide below; arrangement, details, and shape at mapper discretion.  Use of a shrine prefab as-is is fine, though message should be changed.
 
+`info_shrine` should be placed above the table, ideally in a place that makes sense as a point from which aura effects emanate.  This is the center of the aura, so place accordingly.
+
 Shrines have a god associated with them that a mapper specifies with `message`. 
 When blessed, the centerprint displayed will use message like so:
 
