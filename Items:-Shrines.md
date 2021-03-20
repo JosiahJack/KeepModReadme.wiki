@@ -36,12 +36,12 @@ Blessings are always the same according to below, but the response to actions is
 |Shrine Type|Rune Sign|Respect Blessing|Desecration Blessing|Theme Requirements|Recommended Decorations|
 |---|---|---|---|---|---|
 |Earth|Green|Become as stone, grants aura that rapidly provides armor to nearby players and player followers and removes poison buffs, 1 armor per every 0.3 secs.  Prevents and removes curse buffs.  Reduces damage from slime and poison attacks by 75%.|Gives full red armor and map lasting environmental protection against slime and poison.  Aura lost.|Dirt and stone|Wood crates, barrels, mushrooms, slime|
-|Water|Blue|Grants aura that recharges shells 1 per 0.5secs.  Prevents and removes fire buffs.  Reduces damage from fire and lava attacks by 75%.|Grants speed swimming (same effect as wetsuit) for duration of map.  Refills shells to max and increases max shells by 100.  Aura lost.|Grass and stone, must have pool|Vines, drips, pots|
-|Air|White|Inhale deeply.  Grants aura of breath allowing indefinite underwater swimming, aura recharges nails ammo 1 per 0.5secs.|Refills nails to max and increases max nails by 100.  Grants breath healing after resurfacing for any lost health due to drowning that lasts for duration of map. Aura lost.|Wood|Incense smoke, bowls|
-|Fire|Lit Red|||Metal, lava pool|flames and braziers, but not on table structure|
+|Water|Blue|Grants aura that recharges shells 1 per 0.5secs.  Prevents and removes fire buffs.  Reduces damage from fire and lava attacks by 75%.|Grants speed swimming (same effect as wetsuit) for duration of map.  Refills shells to max and increases max shells by 100.  Drowning damage reduced by 50% and fall damage reduced to zero for duration of map.  Aura lost.|Grass and stone, must have pool|Vines, drips, pots|
+|Air|White|Inhale deeply.  Grants aura of breath allowing indefinite underwater swimming, aura recharges nails ammo 1 per 0.5secs.|Refills nails to max and increases max nails by 100.  Grants breath healing after resurfacing for any lost health due to drowning that lasts for duration of map.  Increase jump count by 1. Aura lost.|Wood|Incense smoke, bowls|
+|Fire|Lit Red|Grants aura that recharges lava nails, rockets, and multi-rockets 1 per 0.5 secs, reduces ice and cold creature (e.g. snowmen) damage by 75%.|Refills lava nails, rockets, and multi-rockets to max ammo.  Boosts rocket and multi-rocket max ammo by 50, and boosts lava-nails max ammo by 100.|Metal, lava pool|flames and braziers, but not on table structure|
 |Blood|Dark Red|Blood of ancients courses through you. Rapid healing aura. Heals nearby players and player followers 1 health every 0.3 secs. 
 Recharges bloodcrystals ammo 1 oer 0.5secs.  Prevents and removes bleeding buffs.|Grants maximum overhealth of 250, rots down like megahealth.  Refills bloodcrystals ammo to max. Aura lost.|City floor and bricks, blood trough|Spikes and gibs|
-|Spirit|Purple|||Marble, stainglass, purple pool|purple smoke, magic glitter, bubbles|
+|Spirit|Purple|Holy blessings poured forth.  Aura granted that recharges all mana rapidly, 1 per 0.2 secs for wand mana and elemental mana ammo.  Angelic protection, all damage taken reduced by 50% within aura.|25% damage reduction for map duration|Marble, stainglass, purple pool|purple smoke, magic glitter, bubbles|
 
 .
 
