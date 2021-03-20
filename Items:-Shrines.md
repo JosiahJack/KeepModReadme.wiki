@@ -23,6 +23,13 @@ Example:
 `Elbereth of Earth Shrine has
 blessed you with Elven Sight`
 
+Or
+
+`Elbereth of Earth Shrine has
+lost influence, gain Elves Bane`
+
+Blessings are always the same according to below, but the response to actions is map specific based on the `target` set on the `info_shrine_respect` or `info_shrine_desecrate`
+
 |Shrine Type|Rune Sign|Respect Blessing|Desecration Blessing|Theme Requirements|Recommended Decorations|
 |---|---|---|---|---|---|
 |Earth|Green|||Dirt and stone|Wood crates, barrels, mushrooms, slime|
@@ -31,3 +38,9 @@ blessed you with Elven Sight`
 |Fire|Lit Red|||Metal, lava pool|flames and braziers, but not on table structure|
 |Blood|Dark Red|||City floor and bricks, blood trough|Spikes and gibs|
 |Spirit|Purple|||Marble, stainglass, purple pool|purple smoke, magic glitter, bubbles|
+
+### `info_shrine_respect`
+Grants blessing when used and runs targets.
+#### shrinetype
+* **If Set:** Choice between 0 through 5, Earth, Water, Air, Fire, Blood, and Spirit respectively,  This changes the blessing granted according to the chart here.
+* **If Left Blank:** Defaults to Earth type.
