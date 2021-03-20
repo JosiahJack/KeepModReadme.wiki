@@ -37,9 +37,10 @@ Blessings are always the same according to below, but the response to actions is
 |---|---|---|---|---|---|
 |Earth|Green|Become as stone, grants aura that rapidly provides armor to nearby players and player followers and removes poison buffs, 1 armor per every 0.3 secs.|Gives full red armor and map lasting environmental protection against slime and poison.  Aura lost.|Dirt and stone|Wood crates, barrels, mushrooms, slime|
 |Water|Blue|||Grass and stone, must have pool|Vines, drips, pots|
-|Air|White|||Wood|Incense smoke, bowls|
+|Air|White|Grants aura of breath to nearby players and player followers, allowing indefinite underwater swimming, recharges nails ammo 1 per 0.5secs.|Refills nails to max and grants new max nails of 300.  Grants breath healing for any lost health due to drowning that lasts for duration of map. Aura lost.|Wood|Incense smoke, bowls|
 |Fire|Lit Red|||Metal, lava pool|flames and braziers, but not on table structure|
-|Blood|Dark Red|Blood of ancients courses through you. Rapid healing aura. Heals nearby players and player followers 1 health every 0.3 secs.|Grants maximum overhealth of 250, rots down like megahealth. Aura lost.|City floor and bricks, blood trough|Spikes and gibs|
+|Blood|Dark Red|Blood of ancients courses through you. Rapid healing aura. Heals nearby players and player followers 1 health every 0.3 secs. 
+Recharges bloodcrystals ammo 1 oer 0.5secs.|Grants maximum overhealth of 250, rots down like megahealth.  Refills bloodcrystals ammo to max. Aura lost.|City floor and bricks, blood trough|Spikes and gibs|
 |Spirit|Purple|||Marble, stainglass, purple pool|purple smoke, magic glitter, bubbles|
 
 .
