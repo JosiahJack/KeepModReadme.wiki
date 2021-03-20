@@ -1,0 +1,21 @@
+The inhabitants of the world of Quake are not altogether unreligious.  There is a plenary collection of deities and household teraphim.  Travelers may choose to pay their respects by lighting a candle and thus receive a blessing.  It is important to distinguish between _teraphim_, who serve as physical representatives of deities and _idols_, who are treated as deities of themselves.  However, one may alternatively disregard such lesser deities and distinctions entirely and pay respects to a higher deity by counting these shrines as unholy, desecrating them by smashing them to receive an alternative blessing from an elder god.  What one does must be considered carefully, even atheistically ignoring shrines may have consequences.
+
+Respects are paid simply by walking up to a shrine's table structure.  The candle(s) will be lit by trigger.
+
+Desecration is performed by destroying the shrine table.  Desecration after Respects will remove the respect blessing and may possibly be met with even stronger consequences.
+
+All shrines must have at least one candle placed mostly centered on a 32 high table structure with a thin `trigger_shrine` that is sized 8x32x32, with the trigger thinnest at the table front, touching the table, trigger top surface flush with tabletop, and trigger centered with the table.  Shrine theming should be consistent with the guide below; arrangement, details, and shape at mapper discretion.  Use of a shrine prefab as-is is fine, though message should be changed.
+
+Shrines have a god associated with them and a mapper specified `message` centerprint when Respected or `message2` when Desecrated to indicate, god, shrine type, and blessing in this format:
+`god of type Shrine has
+blessed you with blessing`
+
+Or
+
+`god of type Shrine has lost
+influence, gain blessing`
+
+|Shrine Type|Rune Sign|Respect Blessing|Desecration Blessing|Theme Requirements|Recommended Decorations|
+|---|---|---|---|---|---|
+|Earth|Green|||Dirt and stone|Wood crates, barrels, mushrooms, slime|
+|Water|Blue|||Grass and stone, must have pool|Vines, drips, pots|
