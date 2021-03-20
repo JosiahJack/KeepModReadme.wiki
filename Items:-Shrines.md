@@ -8,8 +8,8 @@ All shrines must have at least one candle placed mostly centered on a 32 high ta
 
 Shrines have a god associated with them and a mapper specified `message` centerprint when Respected or when Desecrated to indicate, god, shrine type, and blessing in this format:
 
-`god of type Shrine has`
-`blessed you with blessing`
+`god of type Shrine has
+blessed you with blessing`
 
 Or
 
@@ -25,3 +25,7 @@ blessed you with Elven Sight`
 |---|---|---|---|---|---|
 |Earth|Green|||Dirt and stone|Wood crates, barrels, mushrooms, slime|
 |Water|Blue|||Grass and stone, must have pool|Vines, drips, pots|
+|Air|White|||Wood|Incense smoke, bowls|
+|Fire|Lit Red|||Metal, lava pool|flames and braziers, but not on table structure|
+|Blood|Dark Red|||City floor and bricks, blood trough|Spikes and gibs|
+|Spirit|Purple|||Marble, stainglass, purple pool|purple smoke, magic glitter, bubbles|
