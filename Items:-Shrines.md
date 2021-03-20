@@ -37,7 +37,7 @@ Blessings are always the same according to below, but the response to actions is
 |Water|Blue|||Grass and stone, must have pool|Vines, drips, pots|
 |Air|White|||Wood|Incense smoke, bowls|
 |Fire|Lit Red|||Metal, lava pool|flames and braziers, but not on table structure|
-|Blood|Dark Red|||City floor and bricks, blood trough|Spikes and gibs|
+|Blood|Dark Red|Rapid healing aura activated within distance of shrine. Heals nearby players and player followers 1 health every 0.2 secs.|Grants maximum overhealth of 250, rots down like megahealth. Aura broken.|City floor and bricks, blood trough|Spikes and gibs|
 |Spirit|Purple|||Marble, stainglass, purple pool|purple smoke, magic glitter, bubbles|
 
 .
@@ -48,6 +48,11 @@ Grants blessing when used and runs targets.
 * **Type:** integer
 * **If Set:** Choice between 0 through 11, Earth, Water, Air, Fire, Blood, Spirit, Earth Desecrate, Water Desecrate, Air Desecrate, Fire Desecrate, Blood Desecrate, and Spirit Desecrate.  This changes the blessing granted according to the chart here.
 * **If Left Blank:** Defaults to Earth type.
+
+#### distance
+* **Type:** float
+* **If Set:** Specifies override distance for aura effects, magic sparkles will shoot at the player to form a sort of beam.  Only affects blessings that have an aura.
+* **If Left Blank:** Defaults to 384.
 
 #### message
 * **Type:** string
