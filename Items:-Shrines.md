@@ -8,7 +8,8 @@ Blessings are only granted for that level.
 
 All shrines must have at least one candle placed mostly centered on a 32 high table structure with a thin `trigger_once` that is sized 8x32x32, with the trigger thinnest at the table front, touching the table, trigger top surface flush with tabletop, and trigger centered with the table.  The `trigger_once` must target an `info_shrine` with a respect type, while the table shall be a `func_breakable` that targets an `info_shrine` with a desecrate type set. Shrine theming should be consistent with the guide below; arrangement, details, and shape at mapper discretion.  Use of a shrine prefab as-is is fine, though message should be changed.
 
-Shrines have a god associated with them and a mapper specified `message` centerprint when Respected or when Desecrated to indicate, god, shrine type, and blessing in this format:
+Shrines have a god associated with them that a mapper specifies with `message`. 
+When blessed, the centerprint displayed will use message like so:
 
 `god of type Shrine has
 blessed you with blessing`
@@ -18,7 +19,7 @@ Or
 `god of type Shrine has lost
 influence, gain blessing`
 
-Example:
+Example (made up) if `message` is `Elbereth`:
 
 `Elbereth of Earth Shrine has
 blessed you with Elven Sight`
@@ -28,7 +29,7 @@ Or
 `Elbereth of Earth Shrine has
 lost influence, gain Elves Bane`
 
-Blessings are always the same according to below, but the response to actions is map specific based on the `target` set on the `info_shrine`.
+Blessings are always the same according to below, but the response to actions is map specific based on the `target` set on the `info_shrine`.  Best practice is for desecration to target delay spawned monsters who have `nomonstercount` of 1 so that shrines who aren't desecrated still show all monsters have been killed.
 
 |Shrine Type|Rune Sign|Respect Blessing|Desecration Blessing|Theme Requirements|Recommended Decorations|
 |---|---|---|---|---|---|
@@ -44,5 +45,11 @@ Blessings are always the same according to below, but the response to actions is
 ### `info_shrine`
 Grants blessing when used and runs targets.
 #### shrinetype
+* **Type:** integer
 * **If Set:** Choice between 0 through 11, Earth, Water, Air, Fire, Blood, Spirit, Earth Desecrate, Water Desecrate, Air Desecrate, Fire Desecrate, Blood Desecrate, and Spirit Desecrate.  This changes the blessing granted according to the chart here.
 * **If Left Blank:** Defaults to Earth type.
+
+#### message
+* **Type:** string
+* **If Set:** Specifies god name.
+* **If Left Blank:** Defaults to `unknown god`.
