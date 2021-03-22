@@ -4,7 +4,7 @@ These items provide protection to the player of various sorts, whether by replen
 Provides health.
 * 25 normal
 * 15 rotten if spawnflag 1 is set.
-* 100 megahealth if spawnflag 2 is set.
+* 100 megahealth if spawnflag 2 is set.  Only megahealth can over heal player past normal max health, up to 250 for multiple megahealths.  Rots down to normal health by losing 1 health per second.
 
 
 ### item_armor1
