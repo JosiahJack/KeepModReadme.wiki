@@ -1,5 +1,12 @@
 These items provide protection to the player of various sorts, whether by replenishing health and armor, or providing some other protective ability against attacks or the environment.
 
+### item_health
+Provides health.
+25 normal
+15 rotten if spawnflag 1 is set.
+100 megahealth if spawnflag 2 is set.
+
+
 ### item_armor1
 armorvalue: 100
 
