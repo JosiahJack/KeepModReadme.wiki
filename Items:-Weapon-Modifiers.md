@@ -1,1 +1,0 @@
-These affect the player's weapons somehow, such as increasing damage.
