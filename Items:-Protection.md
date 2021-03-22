@@ -13,6 +13,7 @@ The following entities redirect to this entity type:
 * `item_healthgem`
 * `item_health_potion`
 
+
 ### `item_armor1`
 armorvalue: 100
 
