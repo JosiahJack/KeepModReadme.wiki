@@ -1,14 +1,14 @@
 These items provide protection to the player of various sorts, whether by replenishing health and armor, or providing some other protective ability against attacks or the environment.
 
 ### `item_health`
-Provides health up to max health.  Normal max health is 100, unless in Evil Mode which derives from Copper mod's modified Nightmare skill and has a limit of 50 max health.
+Adds to player's health up to max health.  Normal max health is 100, unless in Evil Mode which derives from Copper mod's modified Nightmare skill and has a limit of 50 max health.
 * 25 normal if no spawnflag is set.
 * 15 rotten if spawnflag 1 is set.
 * 100 megahealth if spawnflag 2 is set.  Only megahealth can over-heal player past normal max health, up to 250 mega max heslth for multiple megahealths.  Rots down to normal health by losing 1 health per second.
 
 
 ### `item_healthvial`
-Provides randomized 2 to 5 health.
+Adds to player's health randomized 2 to 5 health.
 The following entities redirect to this entity type:
 * `item_healthgem`
 * `item_health_potion`
