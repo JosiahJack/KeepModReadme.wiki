@@ -5,6 +5,16 @@ Some sounds are looping, others are non-looped sounds played via trigger.  Some 
 # Standard Ambient Noises
 These are simply static location, looping sound effects that play the same sound file over and over indefinitely.  These can have their volume and falloff adjusted at map start but cannot be changed once the level has finished starting.
 
+All of the following entities in this table have these properties:
+`spawnflags` - Set 8 Global to play this ambient sound everywhere all the time.  Not recommended unless for small maps in between larger levels.
+`speed` - Set to one of the following to specify the falloff attenuation.  This affects the distance the sound will be heard.
+> * 0: Plays everywhere (same as setting `spawnflags` 8 above)
+> * 1: Default
+> * 2: Idle (not as noticeable)
+> * 3: Static (bit shorter)
+> * 4: Quiet (small radius, still barely audible at longer distances but fades out quicker)
+`volume` - Set to a value from 0 to 1, 0 is silent, 1 is full volume and default.
+
 |Entity Name|Sound File Used|Description|
 |---|---|---|
 |ambient_comp_hum|||
@@ -20,7 +30,7 @@ These are simply static location, looping sound effects that play the same sound
 |ambient_grinder |||
 |ambient_highwind |||
 |ambient_hum1 |||
-|ambient_humming ||Spawnflag 4 changes to Nehahra's sound effect that it used on its `ambient_humming` entities.  Provided for completeness.|
+|ambient_humming ||`spawnflags` 4 changes to Nehahra's sound effect that it used on its `ambient_humming` entities.  Provided for completeness.|
 |ambient_lapping |||
 |ambient_lapping2 |||
 |ambient_lavagurg |||
@@ -38,3 +48,19 @@ These are simply static location, looping sound effects that play the same sound
 |ambient_stargate_hum |||
 |ambient_suck_wind |||
 |ambient_swamp1 |||
+|ambient_swamp2 |||
+|ambient_swamp3 |||
+|ambient_teeth |||
+|ambient_teleport |||
+|ambient_thrum  |||
+|ambient_thunder ||Set `spawnflags` 4 for Regular more frequent thunder, set `spawnflags` 16 for randomized thunder.  Setting `wait` specifies interval time (default 20).  Setting `target` will run targets when thundering, useful to target switchable light(s) and/or lightning sprites for lightning effects.|
+|ambient_waterfall |||
+|ambient_water_fall |||
+|ambient_whnoise |||
+|ambient_zzxzz |||
+
+# Specialty Ambient Noises
+
+#### ambient_generalpurpose 
+Useful to set a custom looping ambient noise
+`noise` - Set to the sound file to play, for example `ambient/demonwind.wav`.  Do not include quotation marks.
