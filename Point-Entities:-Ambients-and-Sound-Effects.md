@@ -7,13 +7,15 @@ These are simply static location, looping sound effects that play the same sound
 
 All of the following entities in this table have these properties:
 `spawnflags` - Set 8 Global to play this ambient sound everywhere all the time.  Not recommended unless for small maps in between larger levels.
+`volume` - Set to a value from 0 to 1, 0 is silent, 1 is full volume and default.
 `speed` - Set to one of the following to specify the falloff attenuation.  This affects the distance the sound will be heard.
 > * 0: Plays everywhere (same as setting `spawnflags` 8 above)
 > * 1: Default
 > * 2: Idle (not as noticeable)
 > * 3: Static (bit shorter)
 > * 4: Quiet (small radius, still barely audible at longer distances but fades out quicker)
-`volume` - Set to a value from 0 to 1, 0 is silent, 1 is full volume and default.
+
+.
 
 |Entity Name|Sound File Used|Description|
 |---|---|---|
