@@ -19,46 +19,45 @@ All of the following entities in this table have these properties:
 
 |Entity Name|Sound File Used|Description|
 |---|---|---|
-|ambient_bublfals|ambience/bublfals.wav||
-|ambient_comp_hum|ambience/comp1.wav||
-|ambient_drain|ambience/drain.wav||
-|ambient_drip|ambience/drip1.wav||
-|ambient_drone|ambience/drone6.wav||
-|ambient_eerie|ambience/rych1.wav||
-|ambient_factory|ambience/factory.wav||
-|ambient_fan_blowing|ambience/fanblow.wav||
-|ambient_flies|ambience/bugs.wav||
-|ambient_flouro_buzz|ambience/buzz1.wav|Fluorescent Light Buzzing Noise, yes fl**o**uro is a typo [sic]|
-|ambient_flys|misc/flys.wav||
-|ambient_grinder|ambience/grinder.wav||
-|ambient_hevifals|ambience/hevifals.wav||
-|ambient_highwind|ambience/highwind.wav||
-|ambient_hum1|ambience/hum1.wav||
+|ambient_bublfals|ambience/bublfals.wav|Bubbly waterfall|
+|ambient_comp_hum|ambience/comp1.wav|Computer beeping and fan noises, subtle|
+|ambient_drain|ambience/drain.wav|Drain gargling|
+|ambient_drip|ambience/drip1.wav|Ultra-classic echoey drip noise in a cave or on pipes or wherever|
+|ambient_drone|ambience/drone6.wav|Engine/machinery sound, typically used on slipgates|
+|ambient_eerie|ambience/rych1.wav|Eerie humming|
+|ambient_factory|ambience/factory.wav|Factory type machinery noises|
+|ambient_fan_blowing|ambience/fanblow.wav|Fan blowing|
+|ambient_flies|ambience/bugs.wav|Nehahra flies buzzing|
+|ambient_flouro_buzz|ambience/buzz1.wav|Fluorescent Light Buzzing Noise with pauses, yes fl**o**uro is a typo [sic]|
+|ambient_flys|misc/flys.wav|Hipnotic flies buzzing|
+|ambient_grinder|ambience/grinder.wav|Grinding churning noise|
+|ambient_hevifals|ambience/hevifals.wav|Heavy waterfall|
+|ambient_highwind|ambience/highwind.wav|Wind noise|
+|ambient_hum1 or ambient_teleport|ambience/hum1.wav|Teleporter noise, the breathy noise used by `trigger_teleport`|
 |ambient_humming|ambience/humming.wav|`spawnflags` 4 changes to Nehahra's sound effect (ambience/maydn.wav) that it used on its `ambient_humming` entities.  Provided for completeness.|
 |ambient_lapping|ambience/wat_amb.wav|Gentle water noise, useful for edges of pools or by dock posts.|
 |ambient_lapping2|ambience/wat_cave.wav|Similar to lapping but more echoey as if in a cave.|
 |ambient_lavagurg|ambience/lavagurg.wav|Lava Gurgling Noise, deeper pitched than water gurgling, sounds viscous|
-|ambient_light_buzz|ambience/fl_hum1.wav||
-|ambient_machines |ambience/begths.wav||
-|ambient_nehum |ambience/filt.wav||
+|ambient_light_buzz|ambience/fl_hum1.wav|Steady fluorescent Light Buzzing Noise|
+|ambient_machines |ambience/begths.wav|Loud Machines|
+|ambient_nehum |ambience/filt.wav|Humming|
 |ambient_rain |ambience/rain.wav|Change `count` to 0 for Rain Runoff (default), 1 for Steady Rain (ambience/rain3.wav), or 2 for Heavy Rain (ambience/rain2.wav).  Uses ambience/rain3.wav if count is higher than 2 or lower than 0.|
-|ambient_riftpower |ambience/riftpowr.wav||
-|ambient_running_lava |ambience/runlava.wav|Lava river noise|
-|ambient_running_water |ambience/runwater.wav|Water river noise|
-|ambient_rushing |ambience/rushing.wav||
-|ambient_sizzle |ambience/amsizl.wav||
-|ambient_stargate_hum|ambience/sgatehum.wav||
-|ambient_suck_wind|ambience/suck1.wav||
-|ambient_swamp1|ambience/swamp1.wav||
-|ambient_swamp2|ambience/swamp2.wav||
-|ambient_swamp3|ambience/swamp3.wav||
-|ambient_teeth|ambience/teeth.wav||
-|ambient_teleport|ambience/hum1.wav|The breathy noise used by `trigger_teleport`|
-|ambient_thrum|ambience/thrum.wav||
-|ambient_waterfall|ambience/waterfal.wav||
-|ambient_water_fall|ambience/wat_fall.wav||
-|ambient_whnoise|ambience/whn.wav||
-|ambient_zzxzz|ambience/flash.wav||
+|ambient_riftpower |ambience/riftpowr.wav|Riftpower|
+|ambient_running_lava |ambience/runlava.wav|Lava river|
+|ambient_running_water |ambience/runwater.wav|Water river|
+|ambient_rushing |ambience/rushing.wav|Whirring|
+|ambient_sizzle |ambience/amsizl.wav|Cooking sizzle|
+|ambient_stargate_hum|ambience/sgatehum.wav|Stargate humming|
+|ambient_suck_wind|ambience/suck1.wav|Classic sky wind noise used outdoors|
+|ambient_swamp1|ambience/swamp1.wav|Frogs croaking|
+|ambient_swamp2|ambience/swamp2.wav|Frogs croaking B|
+|ambient_swamp3|ambience/swamp3.wav|Frogs croaking C|
+|ambient_teeth|ambience/teeth.wav|Teeth chomp chomp chomp|
+|ambient_thrum|ambience/thrum.wav|Thrum|
+|ambient_waterfall|ambience/waterfal.wav|Waterfall|
+|ambient_water_fall|ambience/wat_fall.wav|Waterfall B|
+|ambient_whnoise|ambience/whn.wav|Weird Humming|
+|ambient_zzxzz|ambience/flash.wav|Strange Machinery|
 
 # Specialty Ambient Noises
 
@@ -79,7 +78,13 @@ Plays one of 3 different sounds at randomized interval.
 `noise1` - Set to the 2nd sound file to play, for example `ambient/demonwind.wav`.  Do not include quotation marks.
 `noise2` - Set to the 3rd sound file to play, for example `ambient/demonwind.wav`.  Do not include quotation marks.
 `impulse` - The sound channel to use, 0 - 7, 0 is default.
-`impulse` - The sound channel to use, 0 - 7, 0 is default.
+`wait` - interval time (default 20).
+`delay` - minimum interval time (default 2).
+`waitmin` - initial minimum interval time.
+`waitmin2` - boolean (0 or 1), set to 1 to prevent from turning off on subsequent targetting
+`target` - will run targets when making noise, useful for lights, sparks, etc.
+`spawnflags` - 2 to play once
+`spawnflags` - 64 to start off
 
 #### ambient_custom_wind
 Randomly plays wind gust sounds at randomized intervals.
