@@ -29,7 +29,35 @@ This is used to display a view of the level after completing it.  Typically show
 |Key|Type|Default|Description|
 |---|---|---|---|
 |target|string||Used to trigger actions upon first switching to this intermission camera.  Happens once only.|
-|mangle|string|`0 0 0`|Viewing angle for the intermission camera.
+|mangle|string|`0 0 0`|Viewing angle for the intermission camera. Set as a vector like `p y r` (pitch yaw roll).  Pitch is up and down, negative to look up, positive to look down.  Yaw is the rotation left and right and is same as when setting monster facing direction (e.g. 90 is north, 270 south etc.). Roll is if you want to look at something sideways, positive to tilt your head to the right, negative to tilt your head to the left, 180 to flip upside-down.|
+|fog_density|float|0|Set to change the fog density when switching to this intermission|
+|fog_colour|vector|`0.1 0.1 0.1`|Set to change the fog color when switching to this intermission, set like `r g b` (red green blue) with value between 0 and 1.0.|
+|speed|float|2|Total time to transition from previous fog settings to this intermission's fog settings.|
+
+#### `info_skullwiz_destination `
+Used by `monster_skullwiz` when phasing to teleport to while invisible.  Set `target` and `targetname` to other `info_skullwiz_destination`'s in order to have the `monster_skullwiz` teleport to them in a set sequence.
+|Key|Type|Default|Description|
+|---|---|---|---|
+|target|string||Name of the next `info_skullwiz_destination ` in the chain.|
+|distance|integer|192|The player must be at least this distance away from this point before teleporting to it.|
+
+#### `info_overlord_destination `
+Used by `monster_super_wrath` to teleport to when randomly teleporting away.  Overlord will teleport to a random one of these points.  Set multiple if desired.
+
+#### `info_morph_destination`
+Used by `monster_morph` to teleport to when randomly teleporting away.  Guardian will teleport to a random one of these points.  Set multiple if desired.
+
+#### `info_target`
+Useful to set a position for an object to move towards, such as a door or button.
+
+#### `info_home`
+Useful to set a starting position for a `func_qrobot`.
+
+#### `info_null`
+Useful to set a spotlight target.  Removed on game start.
+
+#### `info_notnull`
+Does nothing...but can!  Useful for various map hacks by giving it various code functions to `think`.
 
 #### `trigger_relay`
 
