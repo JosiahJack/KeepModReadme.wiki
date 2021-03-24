@@ -7,7 +7,7 @@
 |Source Mod|Drake|
 |Health|500|
 |Gib Health|-50|
-|Description|Specialty knight with 4 alternative bosses with unique abilities, see below.  Draws sword when alerted.  If Ambush spawnflag 1 is set, will not make idle noises.|
+|Description|Specialty knight with 4 alternative bosses with unique abilities, see below.  Draws sword when alerted.  If Ambush spawnflag 1 is set, will not make idle noises. * Fire * Earth|
 
 |Attack Type|Attack Name|Description|Damage|
 |-----------|-----------|-----------|------|
