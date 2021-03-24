@@ -19,26 +19,26 @@ All of the following entities in this table have these properties:
 
 |Entity Name|Sound File Used|Description|
 |---|---|---|
-|ambient_comp_hum|||
-|ambient_drain |||
-|ambient_drip |||
-|ambient_drone |||
-|ambient_eerie |||
-|ambient_factory |||
-|ambient_fan_blowing |||
-|ambient_flies |||
-|ambient_flouro_buzz |||
-|ambient_flys |||
-|ambient_grinder |||
+|ambient_bublfals|ambience/bublfals.wav||
+|ambient_comp_hum|ambience/comp1.wav||
+|ambient_drain|ambience/drain.wav||
+|ambient_drip|ambience/drip1.wav||
+|ambient_drone|ambience/drone6.wav||
+|ambient_eerie|ambience/rych1.wav||
+|ambient_factory|ambience/factory.wav||
+|ambient_fan_blowing|ambience/fanblow.wav||
+|ambient_flies|||
+|ambient_flouro_buzz|ambience/buzz1.wav|Fluorescent Light Buzzing Noise, yes fl**o**uro is a typo [sic]|
+|ambient_flys|||
+|ambient_grinder|||
+|ambient_hevifals|ambience/hevifals.wav||
 |ambient_highwind |||
 |ambient_hum1 |||
 |ambient_humming ||`spawnflags` 4 changes to Nehahra's sound effect that it used on its `ambient_humming` entities.  Provided for completeness.|
 |ambient_lapping |||
 |ambient_lapping2 |||
-|ambient_lavagurg |||
-|ambient_hevifals |||
-|ambient_bublfals |||
-|ambient_light_buzz |||
+|ambient_lavagurg |ambience/lavagurg.wav|Lava Gurgling Noise, deeper pitched than water gurgling, sounds viscous|
+|ambient_light_buzz |ambience/fl_hum1.wav||
 |ambient_machines |||
 |ambient_nehum |||
 |ambient_rain ||Change `count` to 0 for Rain Runoff (default), 1 for Steady Rain, or 2 for Heavy Rain|
@@ -48,14 +48,14 @@ All of the following entities in this table have these properties:
 |ambient_rushing |||
 |ambient_sizzle |||
 |ambient_stargate_hum |||
-|ambient_suck_wind |||
-|ambient_swamp1 |||
-|ambient_swamp2 |||
+|ambient_suck_wind |ambience/suck1.wav||
+|ambient_swamp1 |ambience/swamp1.wav||
+|ambient_swamp2 |ambience/swamp2.wav||
 |ambient_swamp3 |||
 |ambient_teeth |||
 |ambient_teleport |||
 |ambient_thrum  |||
-|ambient_thunder ||Set `spawnflags` 4 for Regular more frequent thunder, set `spawnflags` 16 for randomized thunder.  Setting `wait` specifies interval time (default 20).  Setting `target` will run targets when thundering, useful to target switchable light(s) and/or lightning sprites for lightning effects.|
+|ambient_thunder |ambience/thunder1.wav|Set `spawnflags` 4 for Regular more frequent thunder, set `spawnflags` 16 for randomized thunder.  Setting `wait` specifies interval time (default 20).  Setting `target` will run targets when thundering, useful to target switchable light(s) and/or lightning sprites for lightning effects.|
 |ambient_waterfall |||
 |ambient_water_fall |||
 |ambient_whnoise |||
@@ -66,3 +66,34 @@ All of the following entities in this table have these properties:
 #### ambient_generalpurpose 
 Useful to set a custom looping ambient noise
 `noise` - Set to the sound file to play, for example `ambient/demonwind.wav`.  Do not include quotation marks.
+
+#### ambient_custom_sound 
+Plays one of 3 different sounds at randomized interval.
+`noise` - Set to the 1st sound file to play, for example `ambient/demonwind.wav`.  Do not include quotation marks.
+`noise1` - Set to the 2nd sound file to play, for example `ambient/demonwind.wav`.  Do not include quotation marks.
+`noise2` - Set to the 3rd sound file to play, for example `ambient/demonwind.wav`.  Do not include quotation marks.
+`impulse` - The sound channel to use, 0 - 7, 0 is default.
+`impulse` - The sound channel to use, 0 - 7, 0 is default.
+
+#### ambient_custom_wind
+Randomly plays wind gust sounds at randomized intervals.
+Sounds to play:
+> * ad171/ambience/windgust1.wav
+> * ad171/ambience/windgust2.wav
+> * ad171/ambience/windgust3.wav
+> * ad171/ambience/windgust4.wav
+> * ad171/ambience/windgust5.wav
+> * ad171/ambience/windgust6.wav
+
+#### ambient_custom_wood
+Randomly plays wood creaking sounds at randomized intervals.
+Sounds to play:
+> * ad171/ambience/woodcreak2a.wav
+> * ad171/ambience/woodcreak2b.wav
+> * ad171/ambience/woodcreak2c.wav
+> * ad171/ambience/woodcreak2d.wav
+
+#### ambient_custom_chime
+Randomly plays chime sounds at randomized intervals.
+Sounds to play:
+> * ad171/ambience/chimes.wav
