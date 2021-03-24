@@ -65,12 +65,16 @@ All of the following entities in this table have these properties:
 Useful to set a custom looping ambient noise
 `noise` - Set to the sound file to play, for example `ambient/demonwind.wav`.  Do not include quotation marks.
 
+.
+
 #### `ambient_thunder`
 Plays ambience/thunder1.wav.
 `spawnflags` - 4 for Regular more frequent thunder
 `spawnflags` - 16 for randomized thunder.
 `wait` - specifies interval time (default 20).
 `target` - will run targets when thundering, useful to target switchable light(s) and/or lightning sprites for lightning effects.
+
+.
 
 #### `ambient_custom_sound `
 Plays one of 3 different sounds at randomized interval.
@@ -86,6 +90,8 @@ Plays one of 3 different sounds at randomized interval.
 `spawnflags` - 2 to play once
 `spawnflags` - 64 to start off
 
+.
+
 #### `ambient_custom_wind`
 Randomly plays wind gust sounds at randomized intervals.
 Sounds to play:
@@ -96,6 +102,8 @@ Sounds to play:
 > * ad171/ambience/windgust5.wav
 > * ad171/ambience/windgust6.wav
 
+.
+
 #### `ambient_custom_wood`
 Randomly plays wood creaking sounds at randomized intervals.
 Sounds to play:
@@ -103,6 +111,8 @@ Sounds to play:
 > * ad171/ambience/woodcreak2b.wav
 > * ad171/ambience/woodcreak2c.wav
 > * ad171/ambience/woodcreak2d.wav
+
+.
 
 #### `ambient_custom_chime`
 Randomly plays chime sounds at randomized intervals.
