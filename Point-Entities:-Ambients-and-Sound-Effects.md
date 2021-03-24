@@ -85,13 +85,13 @@ Plays ambience/thunder1.wav.  Can be enabled or disabled using the [entity state
 
 #### `ambient_custom_sound `
 Plays one of 3 different sounds at randomized interval.  Can be enabled or disabled using the [entity state system](https://github.com/JosiahJack/KeepModReadme/wiki/Point-Entities:-Logic-and-Entity-State-System).
-`noise` - Set to the 1st sound file to play, for example `ambient/demonwind.wav`.  Do not include quotation marks.
-
-`noise1` - Set to the 2nd sound file to play, for example `ambient/demonwind.wav`.  Do not include quotation marks.
-
-`noise2` - Set to the 3rd sound file to play, for example `ambient/demonwind.wav`.  Do not include quotation marks.
-
-`impulse` - The sound channel to use, 0 - 7, 0 is default.
+|Key|Type|Default|Description|
+|---|---|---|---|
+|`noise`|string||Set to the 1st sound file to play, for example `ambient/demonwind.wav`.  Do not include quotation marks.|
+|`noise1`|string||Set to the 1st sound file to play, for example `ambient/demonwind.wav`.  Do not include quotation marks.|
+|`noise2`|string||Set to the 1st sound file to play, for example `ambient/demonwind.wav`.  Do not include quotation marks.|
+|`impulse`|integer|0|The sound channel to use, 0 - 7|
+|`wait`|integer|0|interval time (default 20).|
 
 `wait` - interval time (default 20).
 
