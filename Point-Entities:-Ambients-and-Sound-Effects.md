@@ -5,7 +5,7 @@ Some sounds are looping, others are non-looped sounds played via trigger.  Some 
 # Standard Ambient Noises
 These are simply static location, looping sound effects that play the same sound file over and over indefinitely.  These can have their volume and falloff adjusted at map start but cannot be changed once the level has finished starting.
 
-All of the following entities in this table have these properties:
+### All of the following entities in this table have these common attributes:
 `spawnflags` - Set 8 Global to play this ambient sound everywhere all the time.  Not recommended unless for small maps in between larger levels.
 `volume` - Set to a value from 0 to 1, 0 is silent, 1 is full volume and default.
 `speed` - Set to one of the following to specify the falloff attenuation.  This affects the distance the sound will be heard.
@@ -61,9 +61,10 @@ All of the following entities in this table have these properties:
 
 # Specialty Ambient Noises
 
-#### `ambient_generalpurpose `
-Useful to set a custom looping ambient noise
+#### `ambient_custom_loop` or `ambient_generalpurpose` or `ambient_custom_water`
+Useful to set a custom looping ambient noise.
 `noise` - Set to the sound file to play, for example `ambient/demonwind.wav`.  Do not include quotation marks.
+`volume` - Set to a value from 0 to 1, 0 is silent, 1 is full volume and default.
 
 .
 
@@ -85,8 +86,17 @@ Plays one of 3 different sounds at randomized interval.
 `wait` - interval time (default 20).
 `delay` - minimum interval time (default 2).
 `waitmin` - initial minimum interval time.
-`waitmin2` - boolean (0 or 1), set to 1 to prevent from turning off on subsequent targetting
+`waitmin2` - boolean (0 or 1), set to 1 to prevent from turning off on subsequent targeting
 `target` - will run targets when making noise, useful for lights, sparks, etc.
+`spawnflags` - 2 to play once
+`spawnflags` - 64 to start off
+
+.
+
+#### `ambient_custom_rain`
+Plays one of 3 different rain types looping.  **Must** be targeted to start.
+`count` - Set to 0 for Default Rain, 1 for Fast Dripping, and 2 for Downpour.
+`volume` - Set to a value from 0 to 1, 0 is silent, 1 is full volume and default.
 `spawnflags` - 2 to play once
 `spawnflags` - 64 to start off
 
@@ -115,6 +125,9 @@ Sounds to play:
 .
 
 #### `ambient_custom_chime`
-Randomly plays chime sounds at randomized intervals.
+Randomly plays chime sounds at randomized intervals.  Can be enabled or disabled using the entity state system.
+`wait` - interval time (default 10).
+`delay` - minimum interval time (default 2).
+`waitmin` - initial minimum interval time.
 Sounds to play:
 > * ad171/ambience/chimes.wav
