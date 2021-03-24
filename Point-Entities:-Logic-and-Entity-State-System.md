@@ -2,6 +2,21 @@ There are various invisible entities that control different aspects of the game 
 
 # General Logic Entities
 
+#### `info_player_start`
+Starting point for the player in single player games.  Also used as one of the spawn points for coop.  Placing more than one will create a warning, should only ever be 1, which is why we have...
+
+#### `info_player_startdev`
+Forced to use and only used as starting point if `developer` is 1.  Useful for immediately starting in area of the map for testing without having to noclip over there.
+
+#### `info_player_start2`
+Starting point for the player in single player games, but only used if the player had all 4 runes in the previous map.  Also used as one of the spawn points for coop if all 4 runes were had in the previous map.
+
+#### `info_player_coop`
+Starting point for coop players.  Coop players will start here first, if present, before picking the `info_player_start`.
+
+#### `info_player_coop2`
+Starting point for coop players.  Coop players will start here first, if present, before picking the `info_player_start`.
+
 #### `trigger_relay`
 
 # Entity State System
