@@ -69,7 +69,7 @@ Useful to set a custom looping ambient noise.
 .
 
 #### `ambient_thunder`
-Plays ambience/thunder1.wav.
+Plays ambience/thunder1.wav.  Can be enabled or disabled using the [entity state system](https://github.com/JosiahJack/KeepModReadme/wiki/Point-Entities:-Logic-and-Entity-State-System).
 `spawnflags` - 4 for Regular more frequent thunder
 `spawnflags` - 16 for randomized thunder.
 `wait` - specifies interval time (default 20).
@@ -78,7 +78,7 @@ Plays ambience/thunder1.wav.
 .
 
 #### `ambient_custom_sound `
-Plays one of 3 different sounds at randomized interval.
+Plays one of 3 different sounds at randomized interval.  Can be enabled or disabled using the [entity state system](https://github.com/JosiahJack/KeepModReadme/wiki/Point-Entities:-Logic-and-Entity-State-System).
 `noise` - Set to the 1st sound file to play, for example `ambient/demonwind.wav`.  Do not include quotation marks.
 `noise1` - Set to the 2nd sound file to play, for example `ambient/demonwind.wav`.  Do not include quotation marks.
 `noise2` - Set to the 3rd sound file to play, for example `ambient/demonwind.wav`.  Do not include quotation marks.
@@ -103,7 +103,7 @@ Plays one of 3 different rain types looping.  **Must** be targeted to start.
 .
 
 #### `ambient_custom_wind`
-Randomly plays wind gust sounds at randomized intervals.
+Randomly plays wind gust sounds at randomized intervals.  Can be enabled or disabled using the [entity state system](https://github.com/JosiahJack/KeepModReadme/wiki/Point-Entities:-Logic-and-Entity-State-System).
 Sounds to play:
 > * ad171/ambience/windgust1.wav
 > * ad171/ambience/windgust2.wav
@@ -115,7 +115,7 @@ Sounds to play:
 .
 
 #### `ambient_custom_wood`
-Randomly plays wood creaking sounds at randomized intervals.
+Randomly plays wood creaking sounds at randomized intervals.  Can be enabled or disabled using the [entity state system](https://github.com/JosiahJack/KeepModReadme/wiki/Point-Entities:-Logic-and-Entity-State-System).
 Sounds to play:
 > * ad171/ambience/woodcreak2a.wav
 > * ad171/ambience/woodcreak2b.wav
@@ -125,7 +125,7 @@ Sounds to play:
 .
 
 #### `ambient_custom_chime`
-Randomly plays chime sounds at randomized intervals.  Can be enabled or disabled using the entity state system.
+Randomly plays chime sounds at randomized intervals.  Can be enabled or disabled using the [entity state system](https://github.com/JosiahJack/KeepModReadme/wiki/Point-Entities:-Logic-and-Entity-State-System).
 `wait` - interval time (default 10).
 `delay` - minimum interval time (default 2).
 `waitmin` - initial minimum interval time.
