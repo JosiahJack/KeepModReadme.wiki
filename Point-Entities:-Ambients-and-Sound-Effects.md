@@ -103,13 +103,20 @@ Plays one of 3 different sounds at randomized interval.  Can be enabled or disab
 
 #### `ambient_custom_rain`
 Plays one of 3 different rain types looping.  **Must** be targeted to start.
-`count` - Set to 0 for Default Rain, 1 for Fast Dripping, and 2 for Downpour.
-
-`volume` - Set to a value from 0 to 1, 0 is silent, 1 is full volume and default.
-
-`spawnflags` - 2 to play once
-
-`spawnflags` - 64 to start off
+|Key|Type|Default|Description|
+|---|---|---|---|
+|`count`|integer|0|Default Rain|
+|||1|Fast Dripping|
+|||2|Downpour|
+|`volume`|integer|1|Downpour|
+|`impulse`|integer|0|The sound channel to use; must be in the range 0 - 7.|
+|`speed`|integer|1|Set normal falloff attenuation.  This affects the distance the sound will be heard.|
+|||0|Plays everwhere|
+|||2|Idle (not as noticeable)|
+|||3|Static (bit shorter)|
+|||4|Quiet (small radius, still barely audible at longer distances but fades out quicker)|
+|`delay`|integer|2|Minimum interval time.|
+|`spawnflags`|integer|64|Always starts off.  Cannot be changed.|
 
 .
 
