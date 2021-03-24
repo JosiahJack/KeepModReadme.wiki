@@ -27,45 +27,51 @@ All of the following entities in this table have these properties:
 |ambient_eerie|ambience/rych1.wav||
 |ambient_factory|ambience/factory.wav||
 |ambient_fan_blowing|ambience/fanblow.wav||
-|ambient_flies|||
+|ambient_flies|ambience/bugs.wav||
 |ambient_flouro_buzz|ambience/buzz1.wav|Fluorescent Light Buzzing Noise, yes fl**o**uro is a typo [sic]|
-|ambient_flys|||
-|ambient_grinder|||
+|ambient_flys|misc/flys.wav||
+|ambient_grinder|ambience/grinder.wav||
 |ambient_hevifals|ambience/hevifals.wav||
-|ambient_highwind |||
-|ambient_hum1 |||
-|ambient_humming ||`spawnflags` 4 changes to Nehahra's sound effect that it used on its `ambient_humming` entities.  Provided for completeness.|
-|ambient_lapping |||
-|ambient_lapping2 |||
-|ambient_lavagurg |ambience/lavagurg.wav|Lava Gurgling Noise, deeper pitched than water gurgling, sounds viscous|
-|ambient_light_buzz |ambience/fl_hum1.wav||
-|ambient_machines |||
-|ambient_nehum |||
-|ambient_rain ||Change `count` to 0 for Rain Runoff (default), 1 for Steady Rain, or 2 for Heavy Rain|
-|ambient_riftpower |||
-|ambient_running_lava |||
-|ambient_running_water |||
-|ambient_rushing |||
-|ambient_sizzle |||
-|ambient_stargate_hum |||
-|ambient_suck_wind |ambience/suck1.wav||
-|ambient_swamp1 |ambience/swamp1.wav||
-|ambient_swamp2 |ambience/swamp2.wav||
-|ambient_swamp3 |||
-|ambient_teeth |||
-|ambient_teleport |||
-|ambient_thrum  |||
-|ambient_thunder |ambience/thunder1.wav|Set `spawnflags` 4 for Regular more frequent thunder, set `spawnflags` 16 for randomized thunder.  Setting `wait` specifies interval time (default 20).  Setting `target` will run targets when thundering, useful to target switchable light(s) and/or lightning sprites for lightning effects.|
-|ambient_waterfall |||
-|ambient_water_fall |||
-|ambient_whnoise |||
-|ambient_zzxzz |||
+|ambient_highwind|ambience/highwind.wav||
+|ambient_hum1|ambience/hum1.wav||
+|ambient_humming|ambience/humming.wav|`spawnflags` 4 changes to Nehahra's sound effect (ambience/maydn.wav) that it used on its `ambient_humming` entities.  Provided for completeness.|
+|ambient_lapping|ambience/wat_amb.wav|Gentle water noise, useful for edges of pools or by dock posts.|
+|ambient_lapping2|ambience/wat_cave.wav|Similar to lapping but more echoey as if in a cave.|
+|ambient_lavagurg|ambience/lavagurg.wav|Lava Gurgling Noise, deeper pitched than water gurgling, sounds viscous|
+|ambient_light_buzz|ambience/fl_hum1.wav||
+|ambient_machines |ambience/begths.wav||
+|ambient_nehum |ambience/filt.wav||
+|ambient_rain |ambience/rain.wav|Change `count` to 0 for Rain Runoff (default), 1 for Steady Rain (ambience/rain3.wav), or 2 for Heavy Rain (ambience/rain2.wav).  Uses ambience/rain3.wav if count is higher than 2 or lower than 0.|
+|ambient_riftpower |ambience/riftpowr.wav||
+|ambient_running_lava |ambience/runlava.wav|Lava river noise|
+|ambient_running_water |ambience/runwater.wav|Water river noise|
+|ambient_rushing |ambience/rushing.wav||
+|ambient_sizzle |ambience/amsizl.wav||
+|ambient_stargate_hum|ambience/sgatehum.wav||
+|ambient_suck_wind|ambience/suck1.wav||
+|ambient_swamp1|ambience/swamp1.wav||
+|ambient_swamp2|ambience/swamp2.wav||
+|ambient_swamp3|ambience/swamp3.wav||
+|ambient_teeth|ambience/teeth.wav||
+|ambient_teleport|ambience/hum1.wav|The breathy noise used by `trigger_teleport`|
+|ambient_thrum|ambience/thrum.wav||
+|ambient_waterfall|ambience/waterfal.wav||
+|ambient_water_fall|ambience/wat_fall.wav||
+|ambient_whnoise|ambience/whn.wav||
+|ambient_zzxzz|ambience/flash.wav||
 
 # Specialty Ambient Noises
 
 #### ambient_generalpurpose 
 Useful to set a custom looping ambient noise
 `noise` - Set to the sound file to play, for example `ambient/demonwind.wav`.  Do not include quotation marks.
+
+#### ambient_thunder
+Plays ambience/thunder1.wav.
+`spawnflags` - 4 for Regular more frequent thunder
+`spawnflags` - 16 for randomized thunder.
+`wait` - specifies interval time (default 20).
+`target` - will run targets when thundering, useful to target switchable light(s) and/or lightning sprites for lightning effects.
 
 #### ambient_custom_sound 
 Plays one of 3 different sounds at randomized interval.
