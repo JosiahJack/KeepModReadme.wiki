@@ -64,9 +64,10 @@ These are simply static location, looping sound effects that play the same sound
 #### `ambient_custom_loop` or `ambient_generalpurpose` or `ambient_custom_water`
 Useful to set a custom looping ambient noise.
 
-`noise` - Set to the sound file to play, for example `ambient/demonwind.wav`.  Do not include quotation marks.
-
-`volume` - Set to a value from 0 to 1, 0 is silent, 1 is full volume and default.
+|Key|Type|Default|Description|
+|---|---|---|---|
+|`noise`|string||Set to the sound file to play, for example `ambient/demonwind.wav`.  Do not include quotation marks.|
+|`volume`|integer|1|Set to a value from 0 to 1, 0 is silent, 1 is full volume and default.|
 
 .
 
