@@ -62,12 +62,73 @@ These are simply static location, looping sound effects that play the same sound
 
 # Specialty Ambient Noises
 
+#### `ambient_custom_chime`
+Randomly plays chime sounds at randomized intervals.  Can be enabled or disabled using the [entity state system](https://github.com/JosiahJack/KeepModReadme/wiki/Point-Entities:-Logic-and-Entity-State-System).
+|Key|Type|Default|Description|
+|---|---|---|---|
+|`noise`|string|ad171/ambience/chimes.wav|Set to the sound file to play.  Do not include quotation marks.|
+|`wait`|integer|10|Maximum interval time.|
+|`delay`|integer|10|Minimum interval time.|
+|`waitmin`|integer|10-20|Initial minimum interval time before first playing sound after enabling.|
+|`waitmin2`|boolean (0 or 1)|-1|Set to 1 to prevent from turning off on subsequent targeting.|
+|`spawnflags`|2|0|Play only once when targeted|
+||64|0|Starts off.  Must have `targetname` set!|
+
+.
+
 #### `ambient_custom_loop` or `ambient_generalpurpose` or `ambient_custom_water`
 Useful to set a custom looping ambient noise.
 |Key|Type|Default|Description|
 |---|---|---|---|
 |`noise`|string||Set to the sound file to play, for example `ambient/demonwind.wav`.  Do not include quotation marks.|
 |`volume`|integer|1|Set to a value from 0 to 1, 0 is silent, 1 is full volume.|
+
+.
+
+#### `ambient_custom_rain`
+Plays one of 3 different rain types looping.  **Must** be targeted to start.
+|Key|Type|Default|Description|
+|---|---|---|---|
+|`count`|integer|0|Default Rain|
+|||1|Fast Dripping|
+|||2|Downpour|
+|`volume`|integer|1|Set to a value from 0 to 1, 0 is silent, 1 is full volume.|
+|`impulse`|integer|0|The sound channel to use; must be in the range 0 - 7.|
+|`speed`|integer|1|Set normal falloff attenuation.  This affects the distance the sound will be heard.|
+|||0|Plays everwhere|
+|||2|Idle (not as noticeable)|
+|||3|Static (bit shorter)|
+|||4|Quiet (small radius, still barely audible at longer distances but fades out quicker)|
+|`delay`|integer|2|Minimum interval time.|
+|`spawnflags`|integer|64|Always starts off.  Cannot be changed.|
+
+Sounds to play:
+> * ad171/ambience/rain1_nl.wav
+> * ad171/ambience/rain2_nl.wav
+
+.
+
+#### `ambient_custom_rumble`
+Randomly plays low rumbling sounds at randomized intervals.  Can be enabled or disabled using the [entity state system](https://github.com/JosiahJack/KeepModReadme/wiki/Point-Entities:-Logic-and-Entity-State-System).
+|Key|Type|Default|Description|
+|---|---|---|---|
+|`count`|integer|0|Pick different sound to start random seed from, 0 through 2|
+|`volume`|integer|0.5|Set to a value from 0 to 1, 0 is silent, 1 is full volume.|
+|`speed`|integer|1|Set normal falloff attenuation.  This affects the distance the sound will be heard.|
+|||0|Plays everwhere|
+|||2|Idle (not as noticeable)|
+|||3|Static (bit shorter)|
+|||4|Quiet (small radius, still barely audible at longer distances but fades out quicker)|
+|`wait`|integer|20|Maximum interval time.|
+|`delay`|integer|20|Minimum interval time.|
+|`waitmin`|integer|6-12|Initial start time.|
+|`spawnflags`|2|0|Play only once when targeted|
+||64|0|Starts off.  Must have `targetname` set!|
+
+Sounds to play:
+> * ad171/ambience/rumble1.wav
+> * ad171/ambience/rumble2.wav
+> * ad171/ambience/rumble3.wav
 
 .
 
@@ -92,29 +153,6 @@ Plays one of 3 different sounds at randomized interval.  Can be enabled or disab
 |`waitmin2`|boolean (0 or 1)|2|Set to 1 to prevent from turning off on subsequent targeting.|
 |`spawnflags`|2|0|Play only once when targeted|
 ||64|0|Starts off.  Must have `targetname` set!|
-
-.
-
-#### `ambient_custom_rain`
-Plays one of 3 different rain types looping.  **Must** be targeted to start.
-|Key|Type|Default|Description|
-|---|---|---|---|
-|`count`|integer|0|Default Rain|
-|||1|Fast Dripping|
-|||2|Downpour|
-|`volume`|integer|1|Set to a value from 0 to 1, 0 is silent, 1 is full volume.|
-|`impulse`|integer|0|The sound channel to use; must be in the range 0 - 7.|
-|`speed`|integer|1|Set normal falloff attenuation.  This affects the distance the sound will be heard.|
-|||0|Plays everwhere|
-|||2|Idle (not as noticeable)|
-|||3|Static (bit shorter)|
-|||4|Quiet (small radius, still barely audible at longer distances but fades out quicker)|
-|`delay`|integer|2|Minimum interval time.|
-|`spawnflags`|integer|64|Always starts off.  Cannot be changed.|
-
-Sounds to play:
-> * ad171/ambience/rain1_nl.wav
-> * ad171/ambience/rain2_nl.wav
 
 .
 
@@ -167,41 +205,3 @@ Sounds to play:
 > * ad171/ambience/woodcreak2b.wav
 > * ad171/ambience/woodcreak2c.wav
 > * ad171/ambience/woodcreak2d.wav
-
-.
-
-#### `ambient_custom_chime`
-Randomly plays chime sounds at randomized intervals.  Can be enabled or disabled using the [entity state system](https://github.com/JosiahJack/KeepModReadme/wiki/Point-Entities:-Logic-and-Entity-State-System).
-|Key|Type|Default|Description|
-|---|---|---|---|
-|`noise`|string|ad171/ambience/chimes.wav|Set to the sound file to play.  Do not include quotation marks.|
-|`wait`|integer|10|Maximum interval time.|
-|`delay`|integer|10|Minimum interval time.|
-|`waitmin`|integer|10-20|Initial minimum interval time before first playing sound after enabling.|
-|`waitmin2`|boolean (0 or 1)|-1|Set to 1 to prevent from turning off on subsequent targeting.|
-|`spawnflags`|2|0|Play only once when targeted|
-||64|0|Starts off.  Must have `targetname` set!|
-
-.
-
-#### `ambient_custom_rumble`
-Randomly plays low rumbling sounds at randomized intervals.  Can be enabled or disabled using the [entity state system](https://github.com/JosiahJack/KeepModReadme/wiki/Point-Entities:-Logic-and-Entity-State-System).
-|Key|Type|Default|Description|
-|---|---|---|---|
-|`count`|integer|0|Pick different sound to start random seed from, 0 through 2|
-|`volume`|integer|0.5|Set to a value from 0 to 1, 0 is silent, 1 is full volume.|
-|`speed`|integer|1|Set normal falloff attenuation.  This affects the distance the sound will be heard.|
-|||0|Plays everwhere|
-|||2|Idle (not as noticeable)|
-|||3|Static (bit shorter)|
-|||4|Quiet (small radius, still barely audible at longer distances but fades out quicker)|
-|`wait`|integer|20|Maximum interval time.|
-|`delay`|integer|20|Minimum interval time.|
-|`waitmin`|integer|6-12|Initial start time.|
-|`spawnflags`|2|0|Play only once when targeted|
-||64|0|Starts off.  Must have `targetname` set!|
-
-Sounds to play:
-> * ad171/ambience/rumble1.wav
-> * ad171/ambience/rumble2.wav
-> * ad171/ambience/rumble3.wav
