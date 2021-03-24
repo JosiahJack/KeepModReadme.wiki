@@ -22,9 +22,14 @@ Secondary starting point for the player in coop games.  Player will spawn here i
 Secondary starting point for the player in deathmatch games.  You should sprinkle at least 4 of these around every level.  `spawnflags` 64 will cause this to start off.  Can be enabled or disabled using the entity state system (see below).
 
 #### `info_skyroom`
-Skyroom camera for QSS/FTE engines for implementation of 3D skyboxes.  Automatically sets worldspawn's `_skyroom` value to the origin vector of the location of this entity.  Overrides worldspawn.
+Skyroom camera for QSS/FTE engines for implementation of 3D skyboxes.  Automatically sets worldspawn's `_skyroom` value to the origin vector of the location of this entity.  Overrides worldspawn.  Only 1 should be used.  If using multiple, the last one placed in the map editor will be used.
 
-
+#### `info_intermission `
+This is used to display a view of the level after completing it.  Typically shows off one of the best viewing angles of an area of the map.  Best if used to showcase memorable setpieces.  Can be and highly recommended to be more than one.  Clicking the mouse switches to the next camera.  Pressing jump will exit the level.
+|Key|Type|Default|Description|
+|---|---|---|---|
+|target|string||Used to trigger actions upon first switching to this intermission camera.  Happens once only.|
+|mangle|string|`0 0 0`|Viewing angle for the intermission camera.
 
 #### `trigger_relay`
 
