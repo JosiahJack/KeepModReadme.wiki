@@ -8,14 +8,23 @@ Starting point for the player in single player games.  Also used as one of the s
 #### `info_player_startdev`
 Forced to use and only used as starting point if `developer` is 1.  Useful for immediately starting in area of the map for testing without having to noclip over there.
 
-#### `info_player_start2`
-Starting point for the player in single player games, but only used if the player had all 4 runes in the previous map.  Also used as one of the spawn points for coop if all 4 runes were had in the previous map.
-
 #### `info_player_coop`
-Starting point for coop players.  Coop players will start here first, if present, before picking the `info_player_start`.
+Starting point for coop players.  Coop players will start here first, if present, before picking the `info_player_start` instead.  `spawnflags` 64 will cause this to start off.  Can be enabled or disabled using the entity state system (see below).
+
+#### `info_player_start2`
+Secondary starting point for the player in single player games.  Player will spawn here if serverflag bitmask value 16, 32, or 64 is true or if player had all 4 runes in previous map.
 
 #### `info_player_coop2`
-Starting point for coop players.  Coop players will start here first, if present, before picking the `info_player_start`.
+Secondary starting point for the player in coop games.  Player will spawn here if serverflag bitmask value 16, 32, or 64 is true or if player had all 4 runes in previous map.  Coop players will start here first, if present and met the above conditions, before picking the `info_player_start2` instead.  `spawnflags` 64 will cause this to start off.  Can be enabled or disabled using the entity state system (see below).
+
+
+#### `info_player_deathmatch `
+Secondary starting point for the player in deathmatch games.  You should sprinkle at least 4 of these around every level.  `spawnflags` 64 will cause this to start off.  Can be enabled or disabled using the entity state system (see below).
+
+#### `info_skyroom`
+Skyroom camera for QSS/FTE engines for implementation of 3D skyboxes.  Automatically sets worldspawn's `_skyroom` value to the origin vector of the location of this entity.  Overrides worldspawn.
+
+
 
 #### `trigger_relay`
 
