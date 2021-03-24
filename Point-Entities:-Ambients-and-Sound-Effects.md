@@ -63,16 +63,22 @@ These are simply static location, looping sound effects that play the same sound
 
 #### `ambient_custom_loop` or `ambient_generalpurpose` or `ambient_custom_water`
 Useful to set a custom looping ambient noise.
+
 `noise` - Set to the sound file to play, for example `ambient/demonwind.wav`.  Do not include quotation marks.
+
 `volume` - Set to a value from 0 to 1, 0 is silent, 1 is full volume and default.
 
 .
 
 #### `ambient_thunder`
 Plays ambience/thunder1.wav.  Can be enabled or disabled using the [entity state system](https://github.com/JosiahJack/KeepModReadme/wiki/Point-Entities:-Logic-and-Entity-State-System).
+
 `spawnflags` - 4 for Regular more frequent thunder
+
 `spawnflags` - 16 for randomized thunder.
+
 `wait` - specifies interval time (default 20).
+
 `target` - will run targets when thundering, useful to target switchable light(s) and/or lightning sprites for lightning effects.
 
 .
@@ -80,15 +86,25 @@ Plays ambience/thunder1.wav.  Can be enabled or disabled using the [entity state
 #### `ambient_custom_sound `
 Plays one of 3 different sounds at randomized interval.  Can be enabled or disabled using the [entity state system](https://github.com/JosiahJack/KeepModReadme/wiki/Point-Entities:-Logic-and-Entity-State-System).
 `noise` - Set to the 1st sound file to play, for example `ambient/demonwind.wav`.  Do not include quotation marks.
+
 `noise1` - Set to the 2nd sound file to play, for example `ambient/demonwind.wav`.  Do not include quotation marks.
+
 `noise2` - Set to the 3rd sound file to play, for example `ambient/demonwind.wav`.  Do not include quotation marks.
+
 `impulse` - The sound channel to use, 0 - 7, 0 is default.
+
 `wait` - interval time (default 20).
+
 `delay` - minimum interval time (default 2).
+
 `waitmin` - initial minimum interval time.
-`waitmin2` - boolean (0 or 1), set to 1 to prevent from turning off on subsequent targeting
+
+`waitmin2` - boolean (0 or 1), set to 1 to prevent from turning off on subsequent targeting.
+
 `target` - will run targets when making noise, useful for lights, sparks, etc.
+
 `spawnflags` - 2 to play once
+
 `spawnflags` - 64 to start off
 
 .
@@ -96,14 +112,18 @@ Plays one of 3 different sounds at randomized interval.  Can be enabled or disab
 #### `ambient_custom_rain`
 Plays one of 3 different rain types looping.  **Must** be targeted to start.
 `count` - Set to 0 for Default Rain, 1 for Fast Dripping, and 2 for Downpour.
+
 `volume` - Set to a value from 0 to 1, 0 is silent, 1 is full volume and default.
+
 `spawnflags` - 2 to play once
+
 `spawnflags` - 64 to start off
 
 .
 
 #### `ambient_custom_wind`
 Randomly plays wind gust sounds at randomized intervals.  Can be enabled or disabled using the [entity state system](https://github.com/JosiahJack/KeepModReadme/wiki/Point-Entities:-Logic-and-Entity-State-System).
+
 Sounds to play:
 > * ad171/ambience/windgust1.wav
 > * ad171/ambience/windgust2.wav
@@ -116,6 +136,7 @@ Sounds to play:
 
 #### `ambient_custom_wood`
 Randomly plays wood creaking sounds at randomized intervals.  Can be enabled or disabled using the [entity state system](https://github.com/JosiahJack/KeepModReadme/wiki/Point-Entities:-Logic-and-Entity-State-System).
+
 Sounds to play:
 > * ad171/ambience/woodcreak2a.wav
 > * ad171/ambience/woodcreak2b.wav
@@ -126,8 +147,36 @@ Sounds to play:
 
 #### `ambient_custom_chime`
 Randomly plays chime sounds at randomized intervals.  Can be enabled or disabled using the [entity state system](https://github.com/JosiahJack/KeepModReadme/wiki/Point-Entities:-Logic-and-Entity-State-System).
+
 `wait` - interval time (default 10).
+
 `delay` - minimum interval time (default 2).
+
 `waitmin` - initial minimum interval time.
+
 Sounds to play:
 > * ad171/ambience/chimes.wav
+
+.
+
+#### `ambient_custom_rumble`
+Randomly plays low rumbling sounds at randomized intervals.  Can be enabled or disabled using the [entity state system](https://github.com/JosiahJack/KeepModReadme/wiki/Point-Entities:-Logic-and-Entity-State-System).
+`volume` - Set to a value from 0 to 1, 0 is silent, 1 is full volume and default.
+
+`wait` - interval time (default 10).
+
+`speed` - Set to one of the following to specify the falloff attenuation.  This affects the distance the sound will be heard.
+> * 0: Plays everywhere (same as setting `spawnflags` 8 above)
+> * 1: Default
+> * 2: Idle (not as noticeable)
+> * 3: Static (bit shorter)
+> * 4: Quiet (small radius, still barely audible at longer distances but fades out quicker)
+
+`delay` - minimum interval time (default 2).
+
+`waitmin` - initial minimum interval time.
+
+Sounds to play:
+> * ad171/ambience/rumble1.wav
+> * ad171/ambience/rumble2.wav
+> * ad171/ambience/rumble3.wav
