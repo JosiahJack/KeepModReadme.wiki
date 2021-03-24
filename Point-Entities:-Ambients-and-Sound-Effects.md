@@ -7,7 +7,7 @@ These are simply static location, looping sound effects that play the same sound
 
 ### All of the following entities in this table have these common attributes:
 `spawnflags` - Set 8 Global to play this ambient sound everywhere all the time.  Not recommended unless for small maps in between larger levels.
-`volume` - Set to a value from 0 to 1, 0 is silent, 1 is full volume and default.
+`volume` - Set to a value from 0 to 1, 0 is silent, 1 is full volume. 0.5 is default for the ambients in the table below.
 `speed` - Set to one of the following to specify the falloff attenuation.  This affects the distance the sound will be heard.
 > * 0: Plays everywhere (same as setting `spawnflags` 8 above)
 > * 1: Default
@@ -54,6 +54,7 @@ These are simply static location, looping sound effects that play the same sound
 |`ambient_swamp3`|ambience/swamp3.wav|Frogs croaking C|
 |`ambient_teeth`|ambience/teeth.wav|Teeth chomp chomp chomp|
 |`ambient_thrum`|ambience/thrum.wav|Thrum|
+|`ambient_thunder`|ambience/thunder1.wav|Constant Thundering|
 |`ambient_waterfall`|ambience/waterfal.wav|Waterfall|
 |`ambient_water_fall`|ambience/wat_fall.wav|Waterfall B|
 |`ambient_whnoise`|ambience/whn.wav|Weird Humming|
@@ -63,24 +64,10 @@ These are simply static location, looping sound effects that play the same sound
 
 #### `ambient_custom_loop` or `ambient_generalpurpose` or `ambient_custom_water`
 Useful to set a custom looping ambient noise.
-
 |Key|Type|Default|Description|
 |---|---|---|---|
 |`noise`|string||Set to the sound file to play, for example `ambient/demonwind.wav`.  Do not include quotation marks.|
 |`volume`|integer|1|Set to a value from 0 to 1, 0 is silent, 1 is full volume and default.|
-
-.
-
-#### `ambient_thunder`
-Plays ambience/thunder1.wav.  Can be enabled or disabled using the [entity state system](https://github.com/JosiahJack/KeepModReadme/wiki/Point-Entities:-Logic-and-Entity-State-System).
-
-`spawnflags` - 4 for Regular more frequent thunder
-
-`spawnflags` - 16 for randomized thunder.
-
-`wait` - specifies interval time (default 20).
-
-`target` - will run targets when thundering, useful to target switchable light(s) and/or lightning sprites for lightning effects.
 
 .
 
@@ -109,7 +96,7 @@ Plays one of 3 different rain types looping.  **Must** be targeted to start.
 |`count`|integer|0|Default Rain|
 |||1|Fast Dripping|
 |||2|Downpour|
-|`volume`|integer|1|Downpour|
+|`volume`|integer|1|Set to a value from 0 to 1, 0 is silent, 1 is full volume and default.|
 |`impulse`|integer|0|The sound channel to use; must be in the range 0 - 7.|
 |`speed`|integer|1|Set normal falloff attenuation.  This affects the distance the sound will be heard.|
 |||0|Plays everwhere|
@@ -123,6 +110,19 @@ Plays one of 3 different rain types looping.  **Must** be targeted to start.
 
 #### `ambient_custom_wind`
 Randomly plays wind gust sounds at randomized intervals.  Can be enabled or disabled using the [entity state system](https://github.com/JosiahJack/KeepModReadme/wiki/Point-Entities:-Logic-and-Entity-State-System).
+|Key|Type|Default|Description|
+|---|---|---|---|
+|`count`|integer|0|Pick different sound to start random seed from, 0 through 5|
+|`volume`|integer|1|Set to a value from 0 to 1, 0 is silent, 1 is full volume and default.|
+|`speed`|integer|1|Set normal falloff attenuation.  This affects the distance the sound will be heard.|
+|||0|Plays everwhere|
+|||2|Idle (not as noticeable)|
+|||3|Static (bit shorter)|
+|||4|Quiet (small radius, still barely audible at longer distances but fades out quicker)|
+|`wait`|integer|10|Maximum interval time.|
+|`delay`|integer|10|Minimum interval time.|
+|`waitmin`|integer|4-8|Initial start time.|
+|`spawnflags`|integer|64|Always starts off.  Cannot be changed.|
 
 Sounds to play:
 > * ad171/ambience/windgust1.wav
@@ -136,6 +136,19 @@ Sounds to play:
 
 #### `ambient_custom_wood`
 Randomly plays wood creaking sounds at randomized intervals.  Can be enabled or disabled using the [entity state system](https://github.com/JosiahJack/KeepModReadme/wiki/Point-Entities:-Logic-and-Entity-State-System).
+|Key|Type|Default|Description|
+|---|---|---|---|
+|`count`|integer|0|Pick different sound to start random seed from, 0 through 3|
+|`volume`|integer|1|Set to a value from 0 to 1, 0 is silent, 1 is full volume and default.|
+|`speed`|integer|2|Set normal falloff attenuation.  This affects the distance the sound will be heard.|
+|||0|Plays everwhere|
+|||2|Idle (not as noticeable)|
+|||3|Static (bit shorter)|
+|||4|Quiet (small radius, still barely audible at longer distances but fades out quicker)|
+|`wait`|integer|30|Maximum interval time.|
+|`delay`|integer|15|Minimum interval time.|
+|`waitmin`|integer|8-16|Initial start time.|
+|`spawnflags`|integer|64|Always starts off.  Cannot be changed.|
 
 Sounds to play:
 > * ad171/ambience/woodcreak2a.wav
