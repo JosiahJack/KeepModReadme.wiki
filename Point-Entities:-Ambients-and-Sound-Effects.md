@@ -87,25 +87,17 @@ Plays ambience/thunder1.wav.  Can be enabled or disabled using the [entity state
 Plays one of 3 different sounds at randomized interval.  Can be enabled or disabled using the [entity state system](https://github.com/JosiahJack/KeepModReadme/wiki/Point-Entities:-Logic-and-Entity-State-System).
 |Key|Type|Default|Description|
 |---|---|---|---|
+|`target`|string|2|If set, will run targets when making noise, useful for lights, sparks, etc.|
 |`noise`|string||Set to the 1st sound file to play, for example `ambient/demonwind.wav`.  Do not include quotation marks.|
 |`noise1`|string||Set to the 1st sound file to play, for example `ambient/demonwind.wav`.  Do not include quotation marks.|
 |`noise2`|string||Set to the 1st sound file to play, for example `ambient/demonwind.wav`.  Do not include quotation marks.|
-|`impulse`|integer|0|The sound channel to use, 0 - 7|
-|`wait`|integer|0|interval time (default 20).|
-
-`wait` - interval time (default 20).
-
-`delay` - minimum interval time (default 2).
-
-`waitmin` - initial minimum interval time.
-
-`waitmin2` - boolean (0 or 1), set to 1 to prevent from turning off on subsequent targeting.
-
-`target` - will run targets when making noise, useful for lights, sparks, etc.
-
-`spawnflags` - 2 to play once
-
-`spawnflags` - 64 to start off
+|`impulse`|integer|0|The sound channel to use; must be in the range 0 - 7.|
+|`wait`|integer|20|Maximum interval time.|
+|`delay`|integer|2|Minimum interval time.|
+|`waitmin`|integer|2|Initial minimum interval time before first playing sound after enabling.|
+|`waitmin2`|boolean (0 or 1)|2|Set to 1 to prevent from turning off on subsequent targeting.|
+|`spawnflags`|2|0|Play only once when targeted|
+||64|0|Starts off.  Must have `targetname` set!|
 
 .
 
