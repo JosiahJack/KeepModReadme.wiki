@@ -12,4 +12,4 @@
 |Attack Type|Attack Name|Description|Damage|
 |-----------|-----------|-----------|------|
 |Melee|Sword Blam|Damages over 4 frames (doubly fast for boss variants)|0-48 unless closer than 60 then it's 0-84|
-||Sword Blam (Boss Variants)|Damages over 4 frames, but doubly fast|0-96 unless closer than 60 then it's 0-132|
+||Sword Blam (common to all Boss Variants)|Damages over 4 frames, but doubly fast|0-96 unless closer than 60 then it's 0-132|
