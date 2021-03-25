@@ -58,6 +58,40 @@ Useful to set a spotlight target.  Removed on game start.
 
 #### `info_notnull`
 Does nothing...but can!  Useful for various map hacks by giving it various code functions to `think`.
+|Key|Type|Description|
+|---|---|---|
+|targetname|string|Name of this entity for use by others either as reference or to trigger the `use` function on this entity.|
+|use|string|Name of the function to execute when this is targeted. Specify as it is found in the qc code, for instance `func_door_use`, without quotes. Requires a `targetname`|
+|think|string|Name of the function that will execute after `nextthink` seconds have elapsed after map start. Specify as it is found in the qc code, for instance `func_door_use`, without quotes. Requires a `targetname`|
+|touch|string|Name of the function that will execute whenever something else registers a touch by physics to this entity. Specify as it is found in the qc code, for instance `func_door_trigger_touch`, without quotes. Requires a `targetname`|
+|nextthink|float|Amount of time in seconds after map start before executing the `think` function.  `think` must be set for this to affect anything.|
+|<field>|<any>|Set any desired fields by adding them manually.  This could be any supported data field defined by the qc code and relevant to the other functions you've set on this hack.  For instance you could set `wait`, `delay`, `count`, `dmg` etc.|
+
+#### `info_command`
+Triggerable console command.  Use with caution!  Be nice!!
+|Key|Type|Default|Description|
+|---|---|---|---|
+|targetname|string||Name of this entity.  Required.|
+|message|string||This is the actual command to pass to the console.  Works as if the player had typed the command into the console once this entity is targeted.|
+|spawnflags|integer|8|No auto newline.  Prevents automatically adding `\n` which would then execute the command.  Useful for sending partial entries to the console one after the other using multiple `info_command` entities.  This makes this `info_command`'s message not execute until another `info_command` is triggered that does not have this spawnflag set.|
+
+#### `info_command_server`
+Same as `info_command` but gets sent to all players and not just the current player on this PC.  Useful for coop or deathmatch.
+|Key|Type|Default|Description|
+|---|---|---|---|
+|targetname|string||Name of this entity.  Required.|
+|message|string||This is the actual command to pass to the console.  Works as if the player had typed the command into the console once this entity is targeted.|
+|spawnflags|integer|2|Activator Only.  Turns this back into an `info_command`.|
+|||8|No auto newline.  Prevents automatically adding `\n` which would then execute the command.  Useful for sending partial entries to the console one after the other using multiple `info_command` entities.  This makes this `info_command`'s message not execute until another `info_command` is triggered that does not have this spawnflag set.|
+
+#### `info_command_spawn`
+Same as `info_command_server`, but automatically carries out when the map starts.
+|Key|Type|Default|Description|
+|---|---|---|---|
+|targetname|string||Name of this entity.  Required.|
+|message|string||This is the actual command to pass to the console.  Works as if the player had typed the command into the console once this entity is targeted.|
+|spawnflags|integer|8|No auto newline.  Prevents automatically adding `\n` which would then execute the command.  Useful for sending partial entries to the console one after the other using multiple `info_command` entities.  This makes this `info_command`'s message not execute until another `info_command` is triggered that does not have this spawnflag set.|
+|||16|Resend on load.  Makes this execute again anytime the player loads from a save/quicksave.|
 
 #### `trigger_relay`
 
