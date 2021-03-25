@@ -93,6 +93,17 @@ Same as `info_command_server`, but automatically carries out when the map starts
 |spawnflags|integer|8|No auto newline.  Prevents automatically adding `\n` which would then execute the command.  Useful for sending partial entries to the console one after the other using multiple `info_command` entities.  This makes this `info_command`'s message not execute until another `info_command` is triggered that does not have this spawnflag set.|
 |||16|Resend on load.  Makes this execute again anytime the player loads from a save/quicksave.|
 
+#### `info_bomb`
+Used as the center point when activating the bomb effect.
+
+#### `info_effect_pulse `
+Projectile light effect.  Laucnhes an invisible projectile that has `effects` set to carry a light with it.  Useful for added dynamic lighting.
+|Key|Type|Default|Description|
+|---|---|---|---|
+|speed|float|400|How fast it should move|
+|delay|float|0.1|Delay in seconds before it sends out a pulse|
+|wait|float|0.1|Interval time between sending another pulse.  Set to -1 for only once, but needs `targetname` set for triggering if so.|
+
 #### `trigger_relay`
 
 # Entity State System
