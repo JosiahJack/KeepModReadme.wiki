@@ -105,7 +105,7 @@ All integer and boolean types below are actually handled as floating point numbe
 
 #### `bboxtype`
 * **Type:** integer
-* **If Set:** Overrides the monsters size.  "bbox" stands for "bounding box" and is the rectilinear, axes-locked size of the monster in the world in x, y, and z directions.  There is a catch, however, as the exact size specified only affects the bullet tracing and impact against the monster and player collision with the monster.  The monster's collision size against the world will always only be one of 2 sizes.  The engine will round the size to the nearest one of these 2: hull1 of 32 x 32 x 56, or hull2 of 64 x 64 x 88. (Technical Note: hull0 is point size 0 x 0 x 0 used by bullets, etc.  The hulls are baked into the map at compile time.).
+* **If Set:** Overrides the monsters size.  "bbox" stands for "bounding box" and is the rectilinear, axes-locked size of the monster in the world in x, y, and z directions.  There is a catch, however, as the exact size specified only affects the bullet tracing and impact against the monster and player collision with the monster.  The monster's collision size against the world will always only be one of 2 sizes.  The engine will round the size to the nearest one of these 2: hull1 of 32 x 32 x 56, or hull2 of 64 x 64 x 88. (Technical Note: hull0 is point size 0 x 0 x 0 used by bullets, etc.  The hulls are baked into the map at compile time.  This size is unrelated to the shown editor's box; the editor will use the fgd's size which could be either one of the hull sizes or the bbox size).
 
 |Bbox Name|Value|Mins, Maxs|Volume|
 |---|---|---|---|
