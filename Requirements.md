@@ -6,4 +6,7 @@ This lists the requirements that this mod aims to fulfill.  Anything that does n
 * Any conflicts in naming are resolved without errors or warnings.
 * A suitable default for any conflicting features or named entities, e.g. monsters with same names, shall be chosen with deference to the most recent mod unless an older mod is more fun or more feature complete, then it shall be the default.
 * Have all settable options from mods available, except where such is impossible to do at scale for all monsters or would be impossible to be consistent at scale or would be unnoticeable by most players if implemented or not.
-* All momsters should be placeable as-is without needing special setups.  A special setup would be requiring a monster to be targeted, requiring any helper entities such as paths or teleport locations or precaching minion setup entities.
+* All monsters should be placeable as-is without needing special setups.  A special setup would be requiring a monster to be targeted, requiring any helper entities such as paths or teleport locations or precaching minion setup entities.
+* Any incorrectly set variables shall fail gracefully, printing a warning without crashing, without exiting to console, and without deleting the entity.  If an entity would have been removed in an error state in other mods, here Keep shall preserve the entity and set it up in a default state rather than remove it.
+* All variable ranges shall be given in the documentation (this wiki).
+* All variable types shall be given in the documentation.
