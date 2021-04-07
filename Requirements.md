@@ -10,3 +10,6 @@ This lists the requirements that this mod aims to fulfill.  Anything that does n
 * Any incorrectly set variables shall fail gracefully, printing a warning without crashing, without exiting to console, and without deleting the entity.  If an entity would have been removed in an error state in other mods, here Keep shall preserve the entity and set it up in a default state rather than remove it.
 * All variable ranges shall be given in the documentation (this wiki).
 * All variable types shall be given in the documentation.
+* All variables' defaults shall be listed in the documentation.  If a default is not listed, it shall be assumed to be 0.
+* Any time the phrase "not set" or "off" is used, it is assumed to have value 0 unless otherwise specified, and any otherwise cases shall be listed specifically.
+* Where helpful or useful, even if default is a standard engine default such as 0, a description shall be given for what that default does.
