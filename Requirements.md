@@ -13,3 +13,6 @@ This lists the requirements that this mod aims to fulfill.  Anything that does n
 * All variables' defaults shall be listed in the documentation.  If a default is not listed, it shall be assumed to be 0.
 * Any time the phrase "not set" or "off" is used, it is assumed to have value 0 unless otherwise specified, and any otherwise cases shall be listed specifically.
 * Where helpful or useful, even if default is a standard engine default such as 0, a description shall be given for what that default does.
+* Full credit shall be given for each included mod.  This shall be done at a minimum by including the readme as it was previously included within the credits folder.
+* Trivial single file readmes will be renamed to "readme_modname" replacing the 'modname' portion with the actual name of the mod for organizational purposes.  Any mod with nontrivial readme shall have such go, unmodified and not renamed inside a folder named with the mod's name and inside credits folder.
+* Mods who were only ever included with maps shall have the particular release package's readme included and renamed acording to the above method.  Mods without specified names will default to the release package's name.
