@@ -2,7 +2,7 @@
 All enemies have certain attributes in common.  All enemies start with `monster_` in their entity's classname.
 
 `Technical Note:
-All integer and boolean types below are actually handled as floating point numbers (e.g. number with a fractional portion like 3.123 instead of just 3) by the game code.  Don't use floating point values on attributes specified as integers or you might have undefined or unexpected behavior.  Most editors should be able to help prevent this or provide a warning.  If a boolean attribute has any value other than 0 (false), it will be treated as a 1 (true).`
+All integer and boolean types below are actually handled as floating point numbers (e.g. number with a fractional portion like 3.123 instead of just 3) by the game code.  Don't use floating point values on attributes specified as integers or you might have undefined or unexpected behavior.  Most editors should be able to help prevent this or provide a warning.  If a boolean attribute has any value other than 0, it will be treated as true.  This does mean negative values are true as well.  Only 0 is false.`
 
 #### `spawnflags`
 * **Type:** integer
