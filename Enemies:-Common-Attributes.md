@@ -1,7 +1,7 @@
 # Common Attributes
 All enemies have certain attributes in common.  All enemies start with `monster_` in their entity's classname.
 
-For understanding the `Type`s given below, refer to [Data Types](https://github.com/JosiahJack/KeepModReadme/wiki/Data-Types)
+For understanding the `Type` given below, refer to [Data Types](https://github.com/JosiahJack/KeepModReadme/wiki/Data-Types)
 
 #### `spawnflags`
 * **Type:** integer
