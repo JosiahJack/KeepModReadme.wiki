@@ -1,5 +1,7 @@
 The inhabitants of the world of Quake are not altogether unreligious.  There is a plenary collection of deities and household teraphim.  Travelers may choose to pay their respects by lighting a candle and thus receive a blessing.  It is important to distinguish between _teraphim_, who serve as physical representatives of deities and _idols_, who are treated as deities of themselves.  However, one may alternatively disregard such lesser deities and distinctions entirely and pay respects to a higher deity by counting these shrines as unholy, desecrating them by smashing them to receive an alternative blessing from an elder god.  What one does must be considered carefully, even atheistically ignoring shrines may have consequences.
 
+### Benefits
+These are the shrine benefits.  Detailed per `style` benefits given in the chart further down.
 **Respects** are paid simply by walking up to a shrine's table structure.  The candle(s) will be lit by trigger.
 
 **Desecration** is performed by destroying the shrine table.  Desecration after Respects will remove the respect blessing and may possibly be met with even stronger consequences.
