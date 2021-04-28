@@ -5,7 +5,7 @@ These are the shrine benefits.  Detailed per `style` benefits given in the chart
 
 **Respects** are paid simply by walking up to a shrine's table structure.  The candle(s) will be lit by trigger.
 
-**Desecration** is performed by destroying the shrine table.  Desecration after Respects will remove the respect blessing and may possibly be met with even stronger consequences.
+**Desecration** is performed by destroying the shrine table.  Desecration after Respects will remove the respect blessing and may possibly be met with even stronger consequences.  Desecration affects all players in coop.
 
 Blessings are only granted for that level.
 
