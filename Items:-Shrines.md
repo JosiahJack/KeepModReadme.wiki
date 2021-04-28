@@ -56,12 +56,12 @@ Grants blessing when used and runs targets.
 #### `style`
 * **Type:** integer
 * **If Set:** Choice between 0 through 5.  This changes the blessing granted according to the chart here.
-* > > Earth
-* > > Water
-* > > Air
-* > > Fire
-* > > Blood
-* > > Spirit
+* * 0 Earth
+* * 1 Water
+* * 2 Air
+* * 3 Fire
+* * 4 Blood
+* * 5 Spirit
 * **If Left Blank:** Defaults to Earth type.
 
 #### `proj_limit`
@@ -78,20 +78,20 @@ Grants blessing when used and runs targets.
 * **Type:** float
 * **If Set:** Specifies time between aura effects taking place, such as healing.  Each instance applies effects by the amount of `cnt`.
 * **If Left Blank:** Defaults to the following based on the `style` chosen.  Ideally, leave at the defaults since the effects are not customizable.
-* > Earth: 0.3
-* > Water: 0.5
-* > Air: 0.5
-* > Fire: 0.5
-* > Blood: 0.3
-* > Spirit: 0.2
+* * Earth: 0.3
+* * Water: 0.5
+* * Air: 0.5
+* * Fire: 0.5
+* * Blood: 0.3
+* * Spirit: 0.2
 
 #### `cnt`
 * **Type:** integer
 * **If Set:** Specifies amount to apply for each effect at each instance every `delay` seconds.  For example, healing effects will add `cnt` + `target.health` every `delay` seconds.  Only applies to entities affected by the aura.
 * **If Left Blank:** Defaults to the following based on the `style` chosen.  Ideally, leave at the defaults since the effects are not customizable.
-* > Earth: 1
-* > Water: 1
-* > Air: 1
-* > Fire: 1
-* > Blood: 1
-* > Spirit: 1
+* * Earth: 1
+* * Water: 1
+* * Air: 1
+* * Fire: 1
+* * Blood: 1
+* * Spirit: 1
