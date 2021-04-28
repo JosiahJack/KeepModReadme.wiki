@@ -28,7 +28,7 @@ you with <blessing>
 Or
 
 ```
-Cthulhu
+<god>
 of the <style> Shrine has lost influence,
 the Elder God blesses with
 <blessing> 
