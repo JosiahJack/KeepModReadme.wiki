@@ -17,20 +17,21 @@ Shrine theming should be consistent with the guide in the chart below; arrangeme
 
 ### Story Elements
 Shrines have a god associated with them that a mapper specifies with `message`.  Associated `<blessing>` is in the chart below with a different blessing message for when a shrine is respected or desecrated. 
-When blessed, the centerprint displayed will display a message like so (defaults given below):
+When blessed, the centerprint displayed will display a message like so:
 
-```Cthulhu
-of the Earth Shrine has blessed
-you with Aura of Earth Magick
-become as stone.
+```
+<god>
+of the <style> Shrine has blessed
+you with <blessing> 
 ```
 
 Or
 
-```Cthulhu
-of the Earth Shrine has lost influence,
+```
+Cthulhu
+of the <style> Shrine has lost influence,
 the Elder God blesses with
-Poison Protection!
+<blessing> 
 ```
 
 ### Aura
