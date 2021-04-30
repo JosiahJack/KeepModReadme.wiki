@@ -49,7 +49,7 @@ Blessings are always the same according to below, but the response to actions is
 |Water|1|Blue|"Aura of Water Magick,\flow as water." Grants aura that recharges shells 1 per 0.5secs.  Prevents and removes fire buffs.  Reduces damage from fire and lava attacks by 75%.|"Swimfall Prowess!" Grants speed swimming (same effect as wetsuit) for duration of map.  Refills shells to max and increases max shells by 100.  Drowning damage reduced by 50% and fall damage reduced to zero for duration of map.  Aura lost.|Grass and stone, must have pool|Vines, drips, pots|
 |Air|2|White|"Aura of Air Magick,\ninhale deeply." Grants aura of breath allowing indefinite underwater swimming, aura recharges nails ammo 1 per 0.5secs.|"Breath of Uplifting!" Refills nails to max and increases max nails by 100.  Grants breath healing after resurfacing for any lost health due to drowning that lasts for duration of map.  Increase jump count by 1. Aura lost.|Wood|Incense smoke, bowls|
 |Fire|3|Lit Red|"Aura of Fire Magick,\nburst with rage." Grants aura that recharges lava nails, rockets, and multi-rockets 1 per 0.5 secs, reduces ice and cold creature (e.g. snowmen) damage by 75%.|"Fire and Power!" Refills lava nails, rockets, and multi-rockets to max ammo.  Boosts rocket and multi-rocket max ammo by 50, and boosts lava-nails max ammo by 100.|Metal, lava pool|flames and braziers, but not on table structure|
-|Blood|4|Dark Red|"Aura of Blood Magik,\nblood of the ancients courses\nthrough you!" Rapid healing aura. Heals nearby players and player followers 1 health every 0.3 secs. Recharges bloodcrystals ammo 1 oer 0.5secs.  Prevents and removes bleeding buffs.|"Overheal Bloodlust!" Grants maximum overhealth of 250, rots down like megahealth.  Refills bloodcrystals ammo to max. Aura lost.|City floor and bricks, blood trough|Spikes and gibs|
+|Blood|4|Dark Red|"Aura of Blood Magik,\nblood of the ancients courses\nthrough you!" Rapid healing aura. Heals nearby players and player followers 1 health every 0.3 secs. Recharges bloodcrystals ammo 1 oer 0.5secs.  Prevents and removes bleeding buffs.|"Overheal Bloodlust!" Grants maximum overhealth of 300, rots down like megahealth. Increases max normal health by 25.  Refills bloodcrystals ammo to max. Aura lost.|City floor and bricks, blood trough|Spikes and gibs|
 |Spirit|5|Purple|"Aura of Spirit Magik,\nthe angels watch over you." Aura granted that recharges all mana rapidly, 1 per 0.2 secs for wand mana and elemental mana ammo.  Angelic protection, all damage taken reduced by 50% within aura.|"Protection of the Watchers!" 25% damage reduction for map duration|Marble, stainglass, purple pool|purple smoke, magic glitter, bubbles|
 
 .
@@ -69,7 +69,7 @@ Grants blessing when used and runs targets.
 
 #### `proj_limit`
 * **Type:** float
-* **If Set:** Specifies override distance for aura effects, magic sparkles will shoot at the player to form a sort of beam.  Only affects blessings that have an aura.
+* **If Set:** Specifies override projection radial distance for aura effects, magic sparkles will shoot at the player to form a sort of beam.  Only affects blessings that have an aura.
 * **If Left Blank:** Defaults to 384.
 
 #### `message`
